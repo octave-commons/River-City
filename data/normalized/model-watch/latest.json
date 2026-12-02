@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-01T04:15:49.760Z",
+  "observed_at": "2026-12-02T12:00:00.288Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -134,49 +134,6 @@
           "expiration_date": null,
           "benchmark_score": null,
           "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-4-turbo:batch",
-          "canonical_slug": "openai/gpt-4-turbo",
-          "name": "OpenAI: GPT-4 Turbo (batch)",
-          "created": 1712620800,
-          "description": "The latest GPT-4 Turbo model with vision capabilities. Vision requests can now use JSON mode and function calling. Training data: up to December 2023.",
-          "context_length": 128000,
-          "max_output_tokens": 4096,
-          "input_modalities": [
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "frequency_penalty",
-            "logit_bias",
-            "logprobs",
-            "max_tokens",
-            "presence_penalty",
-            "response_format",
-            "seed",
-            "stop",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_logprobs",
-            "top_p"
-          ],
-          "pricing": {
-            "input": 5,
-            "cached_input": null,
-            "cache_write": null,
-            "output": 15
-          },
-          "hugging_face_id": null,
-          "expiration_date": null,
-          "benchmark_score": null,
-          "variant": true
         },
         {
           "provider": "openai",
@@ -331,44 +288,6 @@
           "expiration_date": null,
           "benchmark_score": null,
           "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-4.1-nano:batch",
-          "canonical_slug": "openai/gpt-4.1-nano-2025-04-14",
-          "name": "OpenAI: GPT-4.1 Nano (batch)",
-          "created": 1744651369,
-          "description": "For tasks that demand low latency, GPT‑4.1 nano is the fastest and cheapest model in the GPT-4.1 series. It delivers exceptional performance at a small size with its 1 million...",
-          "context_length": 1047576,
-          "max_output_tokens": 32768,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "max_tokens",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_p"
-          ],
-          "pricing": {
-            "input": 0.05,
-            "cached_input": 0.0125,
-            "cache_write": null,
-            "output": 0.2
-          },
-          "hugging_face_id": null,
-          "expiration_date": null,
-          "benchmark_score": null,
-          "variant": true
         },
         {
           "provider": "openai",
@@ -858,48 +777,6 @@
           },
           "hugging_face_id": null,
           "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-image-mini",
-          "canonical_slug": "openai/gpt-5-image-mini",
-          "name": "OpenAI: GPT-5 Image Mini",
-          "created": 1760624583,
-          "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "image",
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "logprobs",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "temperature",
-            "top_logprobs",
-            "top_p",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 2.5,
-            "cached_input": 0.25,
-            "cache_write": null,
-            "output": 2
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-01",
           "benchmark_score": null,
           "variant": false
         },
@@ -2380,10 +2257,10 @@
             "verbosity"
           ],
           "pricing": {
-            "input": 4,
-            "cached_input": 0.4,
-            "cache_write": 5,
-            "output": 20
+            "input": 5,
+            "cached_input": 0.5,
+            "cache_write": 6.25,
+            "output": 30
           },
           "hugging_face_id": null,
           "expiration_date": null,
@@ -2421,10 +2298,10 @@
             "verbosity"
           ],
           "pricing": {
-            "input": 4,
-            "cached_input": 0.4,
-            "cache_write": 5,
-            "output": 20
+            "input": 5,
+            "cached_input": 0.5,
+            "cache_write": 6.25,
+            "output": 30
           },
           "hugging_face_id": null,
           "expiration_date": null,
@@ -2461,10 +2338,10 @@
             "verbosity"
           ],
           "pricing": {
-            "input": 2,
-            "cached_input": 0.2,
-            "cache_write": 2.5,
-            "output": 10
+            "input": 2.5,
+            "cached_input": 0.25,
+            "cache_write": 3.125,
+            "output": 15
           },
           "hugging_face_id": null,
           "expiration_date": null,
@@ -2501,10 +2378,10 @@
             "verbosity"
           ],
           "pricing": {
-            "input": 2,
-            "cached_input": 0.2,
-            "cache_write": 2.5,
-            "output": 10
+            "input": 2.5,
+            "cached_input": 0.25,
+            "cache_write": 3.125,
+            "output": 15
           },
           "hugging_face_id": null,
           "expiration_date": null,
@@ -3970,10 +3847,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.05,
-            "cached_input": 0.05,
+            "input": 0.03,
+            "cached_input": 0.03,
             "cache_write": null,
-            "output": 0.25
+            "output": 0.187
           },
           "hugging_face_id": "openai/gpt-oss-120b",
           "expiration_date": null,
@@ -4200,43 +4077,6 @@
         },
         {
           "provider": "openai",
-          "id": "openai/o3-mini:batch",
-          "canonical_slug": "openai/o3-mini-2025-01-31",
-          "name": "OpenAI: o3 Mini (batch)",
-          "created": 1738351721,
-          "description": "OpenAI o3-mini is a cost-efficient language model optimized for STEM reasoning tasks, particularly excelling in science, mathematics, and coding. This model supports the `reasoning_effort` parameter, which can be set to...",
-          "context_length": 200000,
-          "max_output_tokens": 100000,
-          "input_modalities": [
-            "file",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools"
-          ],
-          "pricing": {
-            "input": 0.55,
-            "cached_input": 0.275,
-            "cache_write": null,
-            "output": 2.2
-          },
-          "hugging_face_id": null,
-          "expiration_date": null,
-          "benchmark_score": null,
-          "variant": true
-        },
-        {
-          "provider": "openai",
           "id": "openai/o3-pro",
           "canonical_slug": "openai/o3-pro-2025-06-10",
           "name": "OpenAI: o3 Pro",
@@ -4308,44 +4148,6 @@
           },
           "hugging_face_id": null,
           "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
-        },
-        {
-          "provider": "openai",
-          "id": "openai/o4-mini:batch",
-          "canonical_slug": "openai/o4-mini-2025-04-16",
-          "name": "OpenAI: o4 Mini (batch)",
-          "created": 1744820942,
-          "description": "OpenAI o4-mini is a compact reasoning model in the o-series, optimized for fast, cost-efficient performance while retaining strong multimodal and agentic capabilities. It supports tool use and demonstrates competitive reasoning...",
-          "context_length": 200000,
-          "max_output_tokens": 100000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools"
-          ],
-          "pricing": {
-            "input": 0.55,
-            "cached_input": 0.1375,
-            "cache_write": null,
-            "output": 2.2
-          },
-          "hugging_face_id": null,
-          "expiration_date": null,
           "benchmark_score": null,
           "variant": true
         }
@@ -6046,9 +5848,9 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.556Z",
-          "content_digest": "5ce267cccd7dce959728c256643295d6411dcc8316aefb339ab1f18cf49024cd",
-          "facts_digest": "57e1d76eb8771a133e648ee4b8cad416dd4719f579320f4dd647f093f4da7df9",
+          "observed_at": "2026-12-02T11:59:59.272Z",
+          "content_digest": "a59111ff684e186c426872b1e582161d525804ba14a8034c88985dd5c7b5b4a5",
+          "facts_digest": "b60de773aaabbf79a52faca1101789885f5517e9c274ddf50ca6c207e96458b3",
           "facts": [
             "* flex remains available on the models listed here as we wind down the beta. we won’t be adding flex to new models. we’ll publish the retirement date in the flex processing guide once confirmed.",
             "fine-tuned models remain available for inference until their base models are deprecated.",
@@ -6056,7 +5858,7 @@
             "gpt-4.1-2025-04-14 deprecated",
             "gpt-4.1-mini-2025-04-14 deprecated",
             "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026.",
-            "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026. fedramp endpoints are also charged a 10% uplift. priority processing was renamed fast mode on july 30, 2026. gpt-5.6 sol’s promotional pricing is available until november 30, 2026.",
+            "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026. fedramp endpoints are also charged a 10% uplift. priority processing was renamed fast mode on july 30, 2026.",
             "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026. for standalone fedramp endpoints, gpt-6 rosalind rates are 10% above the corresponding global rates."
           ]
         },
@@ -6064,8 +5866,8 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.767Z",
-          "content_digest": "d99df03f357b643d3ffe24533537a0d63d33df0c914ea0c93c6165d350d559bb",
+          "observed_at": "2026-12-02T11:59:59.358Z",
+          "content_digest": "5f1bb8518e6b82ed76bc944cd657aa90bf1124f0af5d0393494f0469300e7540",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
             "browse [all models](/api/docs/models/all.md), including deprecated models.",
@@ -6076,14 +5878,15 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.576Z",
-          "content_digest": "f66438a864b8af364b9afa08d77386eb81cac46012f82b0545bab872793885fd",
-          "facts_digest": "5c53504af9af8f8e910d2fde72b47cdf361f8735829cabd910ec045cd6352807",
+          "observed_at": "2026-12-02T11:59:59.368Z",
+          "content_digest": "6e69784db4ca4819a8efafbd4edf6d243e9b33ffc3033f002fddbaa89ac1d6be",
+          "facts_digest": "e80cc109c4be341b8c53b8f0fbf40d8e3e7e5bde8cec14a1d9c682fd1a6755e7",
           "facts": [
             "active. you can use the model through the api. openai hasn’t announced its retirement.",
             "check the documentation regularly for model deprecation updates.",
             "deprecated. openai has announced the model’s retirement. you can still use it until its shutdown date.",
             "for deprecation notice periods and help migrating to a replacement model, see the deprecation policy and migration guidance below.",
+            "for speech migrations, see the realtime api guide , the gpt-live guide , and the transcription guide .",
             "generally available models: at least 6 months.",
             "gpt-3.5-turbo-0301 historical price $15.00 / 1m input tokens + $20.00 / 1m output tokens",
             "gpt-3.5-turbo-0613 historical price $1.50 / 1m input tokens + $2.00 / 1m output tokens",
@@ -7383,8 +7186,8 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.780Z",
-          "content_digest": "953e01282408099f9e407e91729d5ccbbc6150b46a81c953e093586291d6e094",
+          "observed_at": "2026-12-02T11:59:59.471Z",
+          "content_digest": "ccca2c41092a301e509576b81b88d69757a79ee2fda4355516faa5cd77b4db43",
           "facts_digest": "15e8540989d261755643a07fb4d4e890750d9631956c7b2efdd70a417311a8da",
           "facts": [
             "$0.01 usd per ccu (fixed; discounts apply at token-to-ccu conversion, not to the ccu price)",
@@ -7416,7 +7219,7 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.137Z",
+          "observed_at": "2026-12-02T11:59:59.758Z",
           "content_digest": "d5993a497afc13311bbfd072397f3ac864c692b55963ea271742f2f4e4f3c178",
           "facts_digest": "edb02ae50e2bab5c4f0ba2d266147b9d5f903d3da4ed77971538ff0ed5214d4c",
           "facts": [
@@ -7438,8 +7241,8 @@
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.748Z",
-          "content_digest": "06eecd86d054db70fb250cd920cc2cc2c4c43de98e9c45eb4e2787fb79c084c0",
+          "observed_at": "2026-12-02T11:59:59.532Z",
+          "content_digest": "eef1b78d9be944eaa424eb001068133d3cbc6ea0da340f22b65e1541b50eee2f",
           "facts_digest": "28ba71e8559301c2d19fe2c7b09e2b9598b56cbd57427aa9cd6d9fe1cdf4646c",
           "facts": [
             "claude fable 5 and claude mythos 5 use the tokenizer introduced with claude opus 4.7. compared to models before claude opus 4.7, the same text produces roughly 30% more tokens. the exact increase depends on the content and workload shape. use the token counting api with model: \"claude-fable-5\" to measure your prompts under the new tokenizer. see token counts on claude fable and claude mythos models .",
@@ -7545,7 +7348,7 @@
             "output": 2.5
           },
           "hugging_face_id": "moonshotai/Kimi-K2-Instruct-0905",
-          "expiration_date": null,
+          "expiration_date": "2026-12-31",
           "benchmark_score": null,
           "variant": false
         },
@@ -8124,7 +7927,7 @@
           "provider": "kimi",
           "id": "moonshotai/Kimi-K3",
           "created_at": "2026-06-13T06:42:57.000Z",
-          "last_modified": "2026-11-24T08:03:25.000Z",
+          "last_modified": "2026-12-01T13:24:46.000Z",
           "pipeline_tag": "image-text-to-text",
           "library_name": "transformers",
           "tags": [
@@ -8358,7 +8161,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.299Z",
+          "observed_at": "2026-12-02T11:59:59.942Z",
           "content_digest": "e105ee295725b749c9e9afc39ca8c1365babe8774c06a5c02719ae882d1f0d54",
           "facts_digest": "d1900903ba397fffae4ac55ac7cdecf577a4d5412bd06162f08f1872aae4e079",
           "facts": [
@@ -8369,7 +8172,7 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.325Z",
+          "observed_at": "2026-12-02T11:59:59.957Z",
           "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8399,7 +8202,7 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.338Z",
+          "observed_at": "2026-12-02T11:59:59.934Z",
           "content_digest": "e49b75da38270227c0c1c5633a06404a9e85d995a43df017139c8a07cd437be2",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8414,7 +8217,7 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.329Z",
+          "observed_at": "2026-12-02T12:00:00.266Z",
           "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8444,7 +8247,7 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.760Z",
+          "observed_at": "2026-12-02T11:59:59.964Z",
           "content_digest": "e49b75da38270227c0c1c5633a06404a9e85d995a43df017139c8a07cd437be2",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8459,7 +8262,7 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.315Z",
+          "observed_at": "2026-12-02T11:59:59.983Z",
           "content_digest": "9e2fb91c69addc91752166a15f4b90e53f0c0a424485786c27f400a29c3cb95c",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
@@ -8470,7 +8273,7 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.345Z",
+          "observed_at": "2026-12-02T11:59:59.943Z",
           "content_digest": "397449b74cc111c241eb37b9d0be51993689d2132b52d23742f5c143bebcc54d",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
@@ -8483,7 +8286,7 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.371Z",
+          "observed_at": "2026-12-02T11:59:59.946Z",
           "content_digest": "48d3930270ebb2a80df336a0b4dfeee7a014545ba1133a5059f664eb549ba545",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
@@ -8494,7 +8297,7 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.371Z",
+          "observed_at": "2026-12-02T12:00:00.246Z",
           "content_digest": "3e7f416da2857c6e04973083340fbf5dfa6be5581dce085c14bae3b64c0999e5",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
@@ -8810,6 +8613,7 @@
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
+            "logprobs",
             "max_tokens",
             "presence_penalty",
             "reasoning",
@@ -8822,6 +8626,7 @@
             "tool_choice",
             "tools",
             "top_k",
+            "top_logprobs",
             "top_p"
           ],
           "pricing": {
@@ -9022,7 +8827,7 @@
           "created": 1787752741,
           "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
           "context_length": 1048576,
-          "max_output_tokens": 131072,
+          "max_output_tokens": 943718,
           "input_modalities": [
             "image",
             "text",
@@ -9055,10 +8860,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.0356,
+            "input": 0.15,
             "cached_input": 0.03,
             "cache_write": null,
-            "output": 0.0815
+            "output": 0.5
           },
           "hugging_face_id": "zai-org/GLM-5.3-Flash",
           "expiration_date": null,
@@ -9288,6 +9093,56 @@
           "expiration_date": null,
           "benchmark_score": 31.6,
           "variant": true
+        },
+        {
+          "provider": "glm",
+          "id": "z-ai/glm-5.4",
+          "canonical_slug": "z-ai/glm-5.4-20261202",
+          "name": "Z.ai: GLM 5.4",
+          "created": 1796186836,
+          "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+          "context_length": 1048576,
+          "max_output_tokens": 943718,
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ],
+          "pricing": {
+            "input": 1.4,
+            "cached_input": 0.26,
+            "cache_write": null,
+            "output": 4.4
+          },
+          "hugging_face_id": "zai-org/GLM-5.4",
+          "expiration_date": null,
+          "benchmark_score": null,
+          "variant": false
         },
         {
           "provider": "glm",
@@ -10689,8 +10544,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.808Z",
-          "content_digest": "559ae7b0a54e6c5f1c7dbc74354d9f29286bde9c7c161516f22c382005982acf",
+          "observed_at": "2026-12-02T11:59:59.507Z",
+          "content_digest": "18fdad35bed53ceb3800abe97fceb7a0101a7f502168ce97d65bd7710e092240",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10701,8 +10556,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.910Z",
-          "content_digest": "8dd5dbf52122ce7849785322502a8b1227c9ad74d7d4de2de58744c27c20073a",
+          "observed_at": "2026-12-02T11:59:59.498Z",
+          "content_digest": "49e9492c74dc002befbd2516534e9d131afcd2a80bbddaae5cd8ea917db274c5",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -13209,10 +13064,11 @@
           "provider": "mistral",
           "id": "mistralai/Mistral-Multimodal-Embed-1B",
           "created_at": "2026-11-18T10:39:58.000Z",
-          "last_modified": "2026-11-30T13:59:18.000Z",
+          "last_modified": "2026-12-01T16:42:58.000Z",
           "pipeline_tag": "feature-extraction",
           "library_name": "transformers",
           "tags": [
+            "arxiv:2611.40240",
             "contrastive",
             "custom_code",
             "embeddings",
@@ -13224,6 +13080,7 @@
             "multilingual",
             "region:us",
             "safetensors",
+            "sentence-transformers",
             "text-to-video-retrieval",
             "transformers",
             "video-text-retrieval",
@@ -13675,7 +13532,7 @@
           "provider": "mistral",
           "id": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
           "created_at": "2026-10-08T11:36:06.000Z",
-          "last_modified": "2026-10-12T10:28:56.000Z",
+          "last_modified": "2026-12-01T09:33:07.000Z",
           "pipeline_tag": "automatic-speech-recognition",
           "library_name": "vllm",
           "tags": [
@@ -13744,8 +13601,8 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.839Z",
-          "content_digest": "c210f9b2337badaf51b1509650393123477657ba5d0a178f5c0915536928eb32",
+          "observed_at": "2026-12-02T11:59:59.539Z",
+          "content_digest": "0bf1a0a79a4b100aec8bf4819cf0a53ec727138f2e9bf045f972458de1a0cde9",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
             "regional inference (+10%)"
@@ -13755,7 +13612,7 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.962Z",
+          "observed_at": "2026-12-02T11:59:59.547Z",
           "content_digest": "ab7533787f0a4aca64d1ceab766b7bf0cc81185850a453bd3cbeaad2144bd245",
           "facts_digest": "18a8f49c1aa62b9a9d575fb7f71a4a51a4e165834deaad9ef0d158a97fa875dc",
           "facts": [
@@ -13767,7 +13624,7 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:48.843Z",
+          "observed_at": "2026-12-02T11:59:59.517Z",
           "content_digest": "bc3182ec338dd322360d8a18d1bd47eeeab84c2fb00bc8a29bf470a5f41e1c58",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
@@ -13871,10 +13728,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.5,
-            "cached_input": 0.05,
+            "input": 0.25,
+            "cached_input": 0.025,
             "cache_write": null,
-            "output": 1
+            "output": 0.5
           },
           "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
           "expiration_date": null,
@@ -14679,7 +14536,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.606Z",
+          "observed_at": "2026-12-02T12:00:00.286Z",
           "content_digest": "55264efe7dc1a078b7067526f72fa7475e849749cdd43eb62e1853d724ccee50",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14690,7 +14547,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.611Z",
+          "observed_at": "2026-12-02T12:00:00.288Z",
           "content_digest": "47d550d5c6e4b582839e350a8bdaba723232b6e053920ad40c1a753406a00c2f",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14715,8 +14572,8 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-01T04:15:49.657Z",
-          "content_digest": "30fe18aba2dd069a4c163bb09b6fa948a48860f70d8f3250f2f2478d14d8455d",
+          "observed_at": "2026-12-02T12:00:00.283Z",
+          "content_digest": "6fc8181d032a03798332f88aa7f2279d22e764d2300f516d71b38546040a89fe",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
             "by optimizing cot generation strategies, the consumption of redundant tokens has been significantly reduced. in benchmarks such as aime25 and hmmt, the average generation length has decreased by 13% to 30% . this effectively lowers latency and token costs while maintaining model performance.",
