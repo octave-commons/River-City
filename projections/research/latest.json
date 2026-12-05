@@ -1,17 +1,233 @@
 {
   "admission" : {
-    "admitted" : [ ],
-    "suppressed" : [ {
+    "admitted" : [ {
+      "chart-kind" : "freshness",
+      "comparison" : {
+        "approved?" : false,
+        "lower" : 41.0,
+        "n" : 7,
+        "upper" : 64.0,
+        "value" : 60.0
+      },
+      "comparison-key" : "portwatch-visible-vessels/chokepoint4",
+      "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
       "id" : "portwatch/chokepoint4",
-      "reason" : "cooldown",
-      "request-id" : "research-a8541bdcc3200d5151a7adcf6d1469cd4908f19a5f8269074104b76d9b7ba01d"
+      "label" : "Bab el-Mandeb Strait visible vessel passages",
+      "latest" : 23,
+      "normal-regime-established?" : false,
+      "observations" : [ {
+        "date" : "2026-11-16",
+        "day" : 20773,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11947",
+        "value" : 36
+      }, {
+        "date" : "2026-11-17",
+        "day" : 20774,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11948",
+        "value" : 25
+      }, {
+        "date" : "2026-11-18",
+        "day" : 20775,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11949",
+        "value" : 25
+      }, {
+        "date" : "2026-11-19",
+        "day" : 20776,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11950",
+        "value" : 23
+      }, {
+        "date" : "2026-11-20",
+        "day" : 20777,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11951",
+        "value" : 28
+      }, {
+        "date" : "2026-11-21",
+        "day" : 20778,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11952",
+        "value" : 32
+      }, {
+        "date" : "2026-11-22",
+        "day" : 20779,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11953",
+        "value" : 20
+      }, {
+        "date" : "2026-11-23",
+        "day" : 20780,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11954",
+        "value" : 25
+      }, {
+        "date" : "2026-11-24",
+        "day" : 20781,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11955",
+        "value" : 28
+      }, {
+        "date" : "2026-11-25",
+        "day" : 20782,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11956",
+        "value" : 29
+      }, {
+        "date" : "2026-11-26",
+        "day" : 20783,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11957",
+        "value" : 30
+      }, {
+        "date" : "2026-11-27",
+        "day" : 20784,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11958",
+        "value" : 23
+      }, {
+        "date" : "2026-11-28",
+        "day" : 20785,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11959",
+        "value" : 20
+      }, {
+        "date" : "2026-11-29",
+        "day" : 20786,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11960",
+        "value" : 23
+      } ],
+      "points" : 14,
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "rank" : 0,
+      "regime" : {
+        "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
+        "status" : "unknown"
+      },
+      "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+      "research?" : true,
+      "source-age-days" : 6,
+      "spread-relative" : 0.6103542234332425,
+      "unit" : "vessels/day"
     }, {
+      "chart-kind" : "freshness",
+      "comparison" : {
+        "approved?" : false,
+        "lower" : 57.0,
+        "n" : 7,
+        "upper" : 77.0,
+        "value" : 58.0
+      },
+      "comparison-key" : "portwatch-visible-vessels/chokepoint6",
+      "flags" : [ "displaced", "noisy", "regime-unknown", "stale", "unexplained" ],
       "id" : "portwatch/chokepoint6",
-      "reason" : "cooldown",
-      "request-id" : "research-853aeaff28183271f9215dcf11e9120f29934702efb908d396e94cd1516416de"
-    } ]
+      "label" : "Strait of Hormuz visible vessel passages",
+      "latest" : 3,
+      "normal-regime-established?" : false,
+      "observations" : [ {
+        "date" : "2026-11-16",
+        "day" : 20773,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17460",
+        "value" : 3
+      }, {
+        "date" : "2026-11-17",
+        "day" : 20774,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17462",
+        "value" : 1
+      }, {
+        "date" : "2026-11-18",
+        "day" : 20775,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17464",
+        "value" : 3
+      }, {
+        "date" : "2026-11-19",
+        "day" : 20776,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17466",
+        "value" : 3
+      }, {
+        "date" : "2026-11-20",
+        "day" : 20777,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17468",
+        "value" : 4
+      }, {
+        "date" : "2026-11-21",
+        "day" : 20778,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17470",
+        "value" : 4
+      }, {
+        "date" : "2026-11-22",
+        "day" : 20779,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17472",
+        "value" : 1
+      }, {
+        "date" : "2026-11-23",
+        "day" : 20780,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17474",
+        "value" : 1
+      }, {
+        "date" : "2026-11-24",
+        "day" : 20781,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17476",
+        "value" : 0
+      }, {
+        "date" : "2026-11-25",
+        "day" : 20782,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17478",
+        "value" : 1
+      }, {
+        "date" : "2026-11-26",
+        "day" : 20783,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17480",
+        "value" : 2
+      }, {
+        "date" : "2026-11-27",
+        "day" : 20784,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17482",
+        "value" : 3
+      }, {
+        "date" : "2026-11-28",
+        "day" : 20785,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17484",
+        "value" : 2
+      }, {
+        "date" : "2026-11-29",
+        "day" : 20786,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17486",
+        "value" : 3
+      } ],
+      "points" : 14,
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "rank" : 0,
+      "regime" : {
+        "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
+        "status" : "unknown"
+      },
+      "request-id" : "research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+      "research?" : true,
+      "source-age-days" : 6,
+      "spread-relative" : 1.806451612903226,
+      "unit" : "vessels/day"
+    } ],
+    "suppressed" : [ ]
   },
-  "as-of" : "2026-12-03T15:08:14.574743400Z",
+  "as-of" : "2026-12-05T20:37:53.915137250Z",
   "assessments" : [ {
     "chart-kind" : "freshness",
     "comparison" : {
@@ -119,9 +335,9 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-a8541bdcc3200d5151a7adcf6d1469cd4908f19a5f8269074104b76d9b7ba01d",
+    "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
     "research?" : true,
-    "source-age-days" : 4,
+    "source-age-days" : 6,
     "spread-relative" : 0.6103542234332425,
     "unit" : "vessels/day"
   }, {
@@ -231,13 +447,13 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-853aeaff28183271f9215dcf11e9120f29934702efb908d396e94cd1516416de",
+    "request-id" : "research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
     "research?" : true,
-    "source-age-days" : 4,
+    "source-age-days" : 6,
     "spread-relative" : 1.806451612903226,
     "unit" : "vessels/day"
   } ],
-  "chart-path" : "charts/research/2026-12-03-6e0bae6d89523c70.svg",
+  "chart-path" : "charts/research/2026-12-05-99b9a9ea5f6e0d4f.svg",
   "history" : [ {
     "day" : 20778,
     "id" : "portwatch/chokepoint6",
@@ -293,6 +509,12 @@
     "request-id" : "research-b36a1df295490427a04d04d6ca47b9fa2fff40e5d21348a4b5dab123cf6f4b92",
     "status" : "completed"
   }, {
+    "day" : 20792,
+    "id" : "portwatch/chokepoint4",
+    "path" : "data/research/research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+    "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+    "status" : "completed"
+  }, {
     "day" : 20747,
     "id" : "portwatch/chokepoint6",
     "path" : "data/research/research-bba0aaf799f16362442220e4335a1b79e489554f46e80377e30ed38c011ca2fb",
@@ -310,6 +532,12 @@
     "path" : "data/research/research-e160cc1e5091be53dc650556358d19578c7c37fa08d78b449c0c21fe23c82a9f",
     "request-id" : "research-e160cc1e5091be53dc650556358d19578c7c37fa08d78b449c0c21fe23c82a9f",
     "status" : "completed"
+  }, {
+    "day" : 20792,
+    "id" : "portwatch/chokepoint6",
+    "path" : "data/research/research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+    "request-id" : "research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+    "status" : "failed"
   } ],
   "lead" : {
     "chart-kind" : "freshness",
@@ -418,9 +646,9 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-a8541bdcc3200d5151a7adcf6d1469cd4908f19a5f8269074104b76d9b7ba01d",
+    "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
     "research?" : true,
-    "source-age-days" : 4,
+    "source-age-days" : 6,
     "spread-relative" : 0.6103542234332425,
     "unit" : "vessels/day"
   },
@@ -428,11 +656,11 @@
     "event-admission" : "pending",
     "event-host" : "foresight",
     "input-refs" : [ {
-      "digest" : "c25db84ec5a0985ab3ba899404baea62894da0961712f48c4dc37a384bd07f92",
+      "digest" : "4a055844c5cc56bb18108fc33af94c22e6547420e025a478c77c5fdc88696771",
       "lineage/mode" : "direct-source-snapshot",
       "path" : "projections/portwatch/latest.edn",
       "source/id" : "source/imf-portwatch",
-      "source/retrieved-at" : "2026-12-03T15:07:37.480962136Z"
+      "source/retrieved-at" : "2026-12-05T20:37:19.666840565Z"
     } ],
     "ledger-backed?" : false,
     "mode" : "source-evidence-bundles"
@@ -455,5 +683,493 @@
     "version" : 1,
     "window" : 14
   },
-  "results" : [ ]
+  "results" : [ {
+    "path" : "data/research/research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+    "request" : {
+      "as-of" : "2026-12-05T20:37:53.915137250Z",
+      "causal/parents" : [ ],
+      "chart-kind" : "freshness",
+      "comparison" : {
+        "approved?" : false,
+        "lower" : 41.0,
+        "n" : 7,
+        "upper" : 64.0,
+        "value" : 60.0
+      },
+      "comparison-key" : "portwatch-visible-vessels/chokepoint4",
+      "day" : 20792,
+      "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
+      "id" : "portwatch/chokepoint4",
+      "implementation" : {
+        "domain-sha256" : "636457714f9caf8d9717442bd5c2debc748245b8931fa42a1512e4b21e36e984",
+        "law-sha256" : "ab565df45ab31f0df7faa814f60b7c73003c87ba1e0aa3fb08c40a84b6c01f92",
+        "orchestrator-sha256" : "eb5bf4dce7b224b29b5987b87f39a5644d3ab46caedab71bdda41e2969988cc5",
+        "shape-sha256" : "6360d44519801da9fcc9e4fb5d23ba9f0031ac6edd316c78e6de230beb7a0622",
+        "worker-sha256" : "9ff2048af03862cf7f98bbbb7ac40d1c1812c68d1070f81303018665ab643274"
+      },
+      "input-refs" : [ {
+        "digest" : "4a055844c5cc56bb18108fc33af94c22e6547420e025a478c77c5fdc88696771",
+        "lineage/mode" : "direct-source-snapshot",
+        "path" : "projections/portwatch/latest.edn",
+        "source/id" : "source/imf-portwatch",
+        "source/retrieved-at" : "2026-12-05T20:37:19.666840565Z"
+      } ],
+      "label" : "Bab el-Mandeb Strait visible vessel passages",
+      "latest" : 23,
+      "normal-regime-established?" : false,
+      "observations" : [ {
+        "date" : "2026-11-16",
+        "day" : 20773,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11947",
+        "value" : 36
+      }, {
+        "date" : "2026-11-17",
+        "day" : 20774,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11948",
+        "value" : 25
+      }, {
+        "date" : "2026-11-18",
+        "day" : 20775,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11949",
+        "value" : 25
+      }, {
+        "date" : "2026-11-19",
+        "day" : 20776,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11950",
+        "value" : 23
+      }, {
+        "date" : "2026-11-20",
+        "day" : 20777,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11951",
+        "value" : 28
+      }, {
+        "date" : "2026-11-21",
+        "day" : 20778,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11952",
+        "value" : 32
+      }, {
+        "date" : "2026-11-22",
+        "day" : 20779,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11953",
+        "value" : 20
+      }, {
+        "date" : "2026-11-23",
+        "day" : 20780,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11954",
+        "value" : 25
+      }, {
+        "date" : "2026-11-24",
+        "day" : 20781,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11955",
+        "value" : 28
+      }, {
+        "date" : "2026-11-25",
+        "day" : 20782,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11956",
+        "value" : 29
+      }, {
+        "date" : "2026-11-26",
+        "day" : 20783,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11957",
+        "value" : 30
+      }, {
+        "date" : "2026-11-27",
+        "day" : 20784,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11958",
+        "value" : 23
+      }, {
+        "date" : "2026-11-28",
+        "day" : 20785,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11959",
+        "value" : 20
+      }, {
+        "date" : "2026-11-29",
+        "day" : 20786,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/11960",
+        "value" : 23
+      } ],
+      "points" : 14,
+      "policy" : {
+        "abnormal-relative" : 0.25,
+        "cooldown-days" : 7,
+        "divergence-relative" : 0.25,
+        "flat-relative" : 0.03,
+        "max-age-days" : 3,
+        "max-candidates" : 4,
+        "max-relative-uncertainty" : 0.5,
+        "max-response-bytes" : 262144,
+        "max-runs-per-day" : 2,
+        "max-runs-per-report" : 2,
+        "min-points" : 5,
+        "noise-relative" : 0.35,
+        "queries-per-run" : 2,
+        "timeout-ms" : 15000,
+        "version" : 1,
+        "window" : 14
+      },
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "rank" : 0,
+      "regime" : {
+        "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
+        "status" : "unknown"
+      },
+      "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+      "research?" : true,
+      "source-age-days" : 6,
+      "spread-relative" : 0.6103542234332425,
+      "unit" : "vessels/day"
+    },
+    "result" : {
+      "candidates" : [ {
+        "abstract" : null,
+        "evidence_level" : "bibliographic-metadata",
+        "indicators" : [ ],
+        "inspected_text" : "title-only",
+        "peer_review" : "not-verified",
+        "production_change" : false,
+        "proposed_test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+        "publication_type" : "book-chapter",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "status" : "candidate",
+        "title" : "Bab-El-Mandeb Strait",
+        "uri" : "https://doi.org/10.1007/978-3-319-16999-6_376-1"
+      }, {
+        "abstract" : null,
+        "evidence_level" : "bibliographic-metadata",
+        "indicators" : [ ],
+        "inspected_text" : "title-only",
+        "peer_review" : "not-verified",
+        "production_change" : false,
+        "proposed_test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+        "publication_type" : "dataset",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "status" : "candidate",
+        "title" : "Figure 41. Daily vessel transits through the Strait of Hormuz and Bab el-Mandeb, 2026",
+        "uri" : "https://doi.org/10.4060/ce2636en-fig41"
+      }, {
+        "abstract" : null,
+        "evidence_level" : "bibliographic-metadata",
+        "indicators" : [ ],
+        "inspected_text" : "title-only",
+        "peer_review" : "not-verified",
+        "production_change" : false,
+        "proposed_test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+        "publication_type" : "book-chapter",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "status" : "candidate",
+        "title" : "Bab-El-Mandeb Strait",
+        "uri" : "https://doi.org/10.1007/978-3-319-19650-3_376"
+      }, {
+        "abstract" : null,
+        "evidence_level" : "bibliographic-metadata",
+        "indicators" : [ ],
+        "inspected_text" : "title-only",
+        "peer_review" : "not-verified",
+        "production_change" : false,
+        "proposed_test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+        "publication_type" : "book-chapter",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "status" : "candidate",
+        "title" : "Bab-El-Mandeb Strait",
+        "uri" : "https://doi.org/10.1007/978-3-319-16999-6_376-2"
+      } ],
+      "countermodels" : [ {
+        "explanation" : "Coverage, sampling, or source revisions explain the apparent pattern.",
+        "status" : "proposed"
+      }, {
+        "explanation" : "A sustained physical or economic constraint explains the pattern.",
+        "status" : "proposed"
+      } ],
+      "errors" : [ ],
+      "evidence" : [ {
+        "evidence-level" : "bibliographic-metadata",
+        "http-status" : 200,
+        "query" : "Bab el-Mandeb Strait visible vessel passages measurement reliability coverage uncertainty",
+        "raw-path" : "query-0.json",
+        "retrieved-at" : "2026-12-05T20:37:54.598Z",
+        "sha256" : "e86f788fc012a9ae3ed7c7709088995a0607e0ebfb534dacadb55a2c06f34f66",
+        "uri" : "https://api.crossref.org/works?query.bibliographic=Bab+el-Mandeb+Strait+visible+vessel+passages+measurement+reliability+coverage+uncertainty&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink"
+      }, {
+        "evidence-level" : "bibliographic-metadata",
+        "http-status" : 200,
+        "query" : "Bab el-Mandeb Strait visible vessel passages alternative indicators usable capacity delivery disruption",
+        "raw-path" : "query-1.json",
+        "retrieved-at" : "2026-12-05T20:37:54.739Z",
+        "sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "uri" : "https://api.crossref.org/works?query.bibliographic=Bab+el-Mandeb+Strait+visible+vessel+passages+alternative+indicators+usable+capacity+delivery+disruption&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink"
+      } ],
+      "limitation" : "Bounded literature search and available-abstract inspection. Full-text experimental claims and indicator adoption require review. Empty results do not establish absence.",
+      "max-cost-usd" : 0,
+      "production-change?" : false,
+      "proposals" : [ {
+        "indicator" : "Independent usable-capacity or recipient-delivery observations",
+        "production-change?" : false,
+        "rationale" : "Physical passage counts alone do not establish deliverability.",
+        "status" : "proposed"
+      } ],
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "request-id" : "research-b7a64ce8b003db3d8e2855579243fc6c0feb607bcb54349fdf89f9b7d6209410",
+      "requests-attempted" : 2,
+      "runtime" : {
+        "node" : "v24.22.3"
+      },
+      "status" : "completed",
+      "tests" : [ {
+        "falsifies" : "Reject a common-basis disagreement if reconciled revisions remove it.",
+        "status" : "proposed",
+        "test" : "Match dates, geography, unit, observation definition and revision state across sources."
+      }, {
+        "falsifies" : "Reject persistence if the next comparable observations return inside the descriptive historical band.",
+        "status" : "proposed",
+        "test" : "Compare a fresh independent deliverability observation with the next canonical observation."
+      }, {
+        "falsifies" : "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "source-uri" : "https://doi.org/10.1007/978-3-319-16999-6_376-1",
+        "status" : "proposed",
+        "test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation."
+      }, {
+        "falsifies" : "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "source-uri" : "https://doi.org/10.4060/ce2636en-fig41",
+        "status" : "proposed",
+        "test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation."
+      }, {
+        "falsifies" : "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "source-uri" : "https://doi.org/10.1007/978-3-319-19650-3_376",
+        "status" : "proposed",
+        "test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation."
+      }, {
+        "falsifies" : "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+        "source-sha256" : "8b00460ff372d19daa932e9a0a1392a3e1069e08a9e17d408071e6f9a315880b",
+        "source-uri" : "https://doi.org/10.1007/978-3-319-16999-6_376-2",
+        "status" : "proposed",
+        "test" : "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation."
+      } ]
+    }
+  }, {
+    "path" : "data/research/research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+    "request" : {
+      "as-of" : "2026-12-05T20:37:53.915137250Z",
+      "causal/parents" : [ ],
+      "chart-kind" : "freshness",
+      "comparison" : {
+        "approved?" : false,
+        "lower" : 57.0,
+        "n" : 7,
+        "upper" : 77.0,
+        "value" : 58.0
+      },
+      "comparison-key" : "portwatch-visible-vessels/chokepoint6",
+      "day" : 20792,
+      "flags" : [ "displaced", "noisy", "regime-unknown", "stale", "unexplained" ],
+      "id" : "portwatch/chokepoint6",
+      "implementation" : {
+        "domain-sha256" : "636457714f9caf8d9717442bd5c2debc748245b8931fa42a1512e4b21e36e984",
+        "law-sha256" : "ab565df45ab31f0df7faa814f60b7c73003c87ba1e0aa3fb08c40a84b6c01f92",
+        "orchestrator-sha256" : "eb5bf4dce7b224b29b5987b87f39a5644d3ab46caedab71bdda41e2969988cc5",
+        "shape-sha256" : "6360d44519801da9fcc9e4fb5d23ba9f0031ac6edd316c78e6de230beb7a0622",
+        "worker-sha256" : "9ff2048af03862cf7f98bbbb7ac40d1c1812c68d1070f81303018665ab643274"
+      },
+      "input-refs" : [ {
+        "digest" : "4a055844c5cc56bb18108fc33af94c22e6547420e025a478c77c5fdc88696771",
+        "lineage/mode" : "direct-source-snapshot",
+        "path" : "projections/portwatch/latest.edn",
+        "source/id" : "source/imf-portwatch",
+        "source/retrieved-at" : "2026-12-05T20:37:19.666840565Z"
+      } ],
+      "label" : "Strait of Hormuz visible vessel passages",
+      "latest" : 3,
+      "normal-regime-established?" : false,
+      "observations" : [ {
+        "date" : "2026-11-16",
+        "day" : 20773,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17460",
+        "value" : 3
+      }, {
+        "date" : "2026-11-17",
+        "day" : 20774,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17462",
+        "value" : 1
+      }, {
+        "date" : "2026-11-18",
+        "day" : 20775,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17464",
+        "value" : 3
+      }, {
+        "date" : "2026-11-19",
+        "day" : 20776,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17466",
+        "value" : 3
+      }, {
+        "date" : "2026-11-20",
+        "day" : 20777,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17468",
+        "value" : 4
+      }, {
+        "date" : "2026-11-21",
+        "day" : 20778,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17470",
+        "value" : 4
+      }, {
+        "date" : "2026-11-22",
+        "day" : 20779,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17472",
+        "value" : 1
+      }, {
+        "date" : "2026-11-23",
+        "day" : 20780,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17474",
+        "value" : 1
+      }, {
+        "date" : "2026-11-24",
+        "day" : 20781,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17476",
+        "value" : 0
+      }, {
+        "date" : "2026-11-25",
+        "day" : 20782,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17478",
+        "value" : 1
+      }, {
+        "date" : "2026-11-26",
+        "day" : 20783,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17480",
+        "value" : 2
+      }, {
+        "date" : "2026-11-27",
+        "day" : 20784,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17482",
+        "value" : 3
+      }, {
+        "date" : "2026-11-28",
+        "day" : 20785,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17484",
+        "value" : 2
+      }, {
+        "date" : "2026-11-29",
+        "day" : 20786,
+        "event-ids" : [ ],
+        "source-ref" : "imf-portwatch/17486",
+        "value" : 3
+      } ],
+      "points" : 14,
+      "policy" : {
+        "abnormal-relative" : 0.25,
+        "cooldown-days" : 7,
+        "divergence-relative" : 0.25,
+        "flat-relative" : 0.03,
+        "max-age-days" : 3,
+        "max-candidates" : 4,
+        "max-relative-uncertainty" : 0.5,
+        "max-response-bytes" : 262144,
+        "max-runs-per-day" : 2,
+        "max-runs-per-report" : 2,
+        "min-points" : 5,
+        "noise-relative" : 0.35,
+        "queries-per-run" : 2,
+        "timeout-ms" : 15000,
+        "version" : 1,
+        "window" : 14
+      },
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "rank" : 0,
+      "regime" : {
+        "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
+        "status" : "unknown"
+      },
+      "request-id" : "research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+      "research?" : true,
+      "source-age-days" : 6,
+      "spread-relative" : 1.806451612903226,
+      "unit" : "vessels/day"
+    },
+    "result" : {
+      "candidates" : [ ],
+      "countermodels" : [ {
+        "explanation" : "Coverage, sampling, or source revisions explain the apparent pattern.",
+        "status" : "proposed"
+      }, {
+        "explanation" : "A sustained physical or economic constraint explains the pattern.",
+        "status" : "proposed"
+      } ],
+      "errors" : [ {
+        "error" : "http-429",
+        "query" : "Strait of Hormuz visible vessel passages measurement reliability coverage uncertainty"
+      }, {
+        "error" : "http-429",
+        "query" : "Strait of Hormuz visible vessel passages alternative indicators usable capacity delivery disruption"
+      } ],
+      "evidence" : [ {
+        "evidence-level" : "bibliographic-metadata",
+        "http-status" : 429,
+        "query" : "Strait of Hormuz visible vessel passages measurement reliability coverage uncertainty",
+        "raw-path" : "query-0.json",
+        "retrieved-at" : "2026-12-05T20:37:55.046Z",
+        "sha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "uri" : "https://api.crossref.org/works?query.bibliographic=Strait+of+Hormuz+visible+vessel+passages+measurement+reliability+coverage+uncertainty&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink"
+      }, {
+        "evidence-level" : "bibliographic-metadata",
+        "http-status" : 429,
+        "query" : "Strait of Hormuz visible vessel passages alternative indicators usable capacity delivery disruption",
+        "raw-path" : "query-1.json",
+        "retrieved-at" : "2026-12-05T20:37:55.116Z",
+        "sha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "uri" : "https://api.crossref.org/works?query.bibliographic=Strait+of+Hormuz+visible+vessel+passages+alternative+indicators+usable+capacity+delivery+disruption&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink"
+      } ],
+      "limitation" : "Bounded literature search and available-abstract inspection. Full-text experimental claims and indicator adoption require review. Empty results do not establish absence.",
+      "max-cost-usd" : 0,
+      "production-change?" : false,
+      "proposals" : [ {
+        "indicator" : "Independent usable-capacity or recipient-delivery observations",
+        "production-change?" : false,
+        "rationale" : "Physical passage counts alone do not establish deliverability.",
+        "status" : "proposed"
+      } ],
+      "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+      "request-id" : "research-e8898fd861879aa77d9547fc0a1231b5c90a57b1c3a8a1e547e7ea02dd80192d",
+      "requests-attempted" : 2,
+      "runtime" : {
+        "node" : "v24.22.3"
+      },
+      "status" : "failed",
+      "tests" : [ {
+        "falsifies" : "Reject a common-basis disagreement if reconciled revisions remove it.",
+        "status" : "proposed",
+        "test" : "Match dates, geography, unit, observation definition and revision state across sources."
+      }, {
+        "falsifies" : "Reject persistence if the next comparable observations return inside the descriptive historical band.",
+        "status" : "proposed",
+        "test" : "Compare a fresh independent deliverability observation with the next canonical observation."
+      } ]
+    }
+  } ]
 }

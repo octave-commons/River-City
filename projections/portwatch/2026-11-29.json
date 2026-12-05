@@ -18,7 +18,7 @@
     "through" : "2026-11-29",
     "years" : [ 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 ]
   },
-  "generated-at" : "2026-12-03T15:08:14.167444630Z",
+  "generated-at" : "2026-12-05T20:37:53.498802142Z",
   "latest" : [ {
     "baseline-max" : 89.0,
     "baseline-median" : 60.0,
@@ -9441,5 +9441,5 @@
     "vessels-total" : 3
   } ],
   "source/id" : "source/imf-portwatch",
-  "source/retrieved-at" : "2026-12-03T15:07:37.480962136Z"
+  "source/retrieved-at" : "2026-12-05T20:37:19.666840565Z"
 }
