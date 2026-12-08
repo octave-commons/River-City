@@ -4,14 +4,14 @@
     "suppressed" : [ {
       "id" : "portwatch/chokepoint4",
       "reason" : "cooldown",
-      "request-id" : "research-cdde00bccbfe2c523ccf0c628a6a81ad3ac532b95a4012c42f42f8bdd6b9a51d"
+      "request-id" : "research-1be10b3822f8f18a018a4132d6fe47309fbb33357f45cf7ddefaf09e8b2442d1"
     }, {
       "id" : "portwatch/chokepoint6",
       "reason" : "cooldown",
-      "request-id" : "research-4b9725ddd53b788778e08bb1d58c57695db59592015d81e3f68b9de20525f614"
+      "request-id" : "research-2815c9419761f5332feb2ecfeead9ef6e97f5dfc9e37be9e1e6f9267c1afbd25"
     } ]
   },
-  "as-of" : "2026-12-06T20:39:26.472185985Z",
+  "as-of" : "2026-12-08T02:12:41.504261728Z",
   "assessments" : [ {
     "chart-kind" : "freshness",
     "comparison" : {
@@ -119,9 +119,9 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-cdde00bccbfe2c523ccf0c628a6a81ad3ac532b95a4012c42f42f8bdd6b9a51d",
+    "request-id" : "research-1be10b3822f8f18a018a4132d6fe47309fbb33357f45cf7ddefaf09e8b2442d1",
     "research?" : true,
-    "source-age-days" : 7,
+    "source-age-days" : 9,
     "spread-relative" : 0.6103542234332425,
     "unit" : "vessels/day"
   }, {
@@ -231,13 +231,13 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-4b9725ddd53b788778e08bb1d58c57695db59592015d81e3f68b9de20525f614",
+    "request-id" : "research-2815c9419761f5332feb2ecfeead9ef6e97f5dfc9e37be9e1e6f9267c1afbd25",
     "research?" : true,
-    "source-age-days" : 7,
+    "source-age-days" : 9,
     "spread-relative" : 1.806451612903226,
     "unit" : "vessels/day"
   } ],
-  "chart-path" : "charts/research/2026-12-06-7f8a0da2aa8dff70.svg",
+  "chart-path" : "charts/research/2026-12-08-ce4cef49c1336049.svg",
   "history" : [ {
     "day" : 20778,
     "id" : "portwatch/chokepoint6",
@@ -430,9 +430,9 @@
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-cdde00bccbfe2c523ccf0c628a6a81ad3ac532b95a4012c42f42f8bdd6b9a51d",
+    "request-id" : "research-1be10b3822f8f18a018a4132d6fe47309fbb33357f45cf7ddefaf09e8b2442d1",
     "research?" : true,
-    "source-age-days" : 7,
+    "source-age-days" : 9,
     "spread-relative" : 0.6103542234332425,
     "unit" : "vessels/day"
   },
@@ -440,11 +440,11 @@
     "event-admission" : "pending",
     "event-host" : "foresight",
     "input-refs" : [ {
-      "digest" : "f4157a284cdfef038c49270bcc0c338fce604fe914a9146acf37089fb1a76e99",
+      "digest" : "fa3c6555423eb0ae06f60e60ea626b9eed59ee7b075ea8d8329e85255249e6f3",
       "lineage/mode" : "direct-source-snapshot",
       "path" : "projections/portwatch/latest.edn",
       "source/id" : "source/imf-portwatch",
-      "source/retrieved-at" : "2026-12-06T20:39:05.453654305Z"
+      "source/retrieved-at" : "2026-12-08T02:12:15.725168845Z"
     } ],
     "ledger-backed?" : false,
     "mode" : "source-evidence-bundles"
