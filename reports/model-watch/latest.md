@@ -1,15 +1,15 @@
 # River City model-economics watch
 
-Observed: 2026-12-08T03:13:13.436Z
+Observed: 2026-12-09T00:22:01.853Z
 
-11 material change(s) crossed the alert gate.
+3 material change(s) crossed the alert gate.
 
 ## Coverage
 
 - GPT / OpenAI: 99 OpenRouter rows; 39 official Hugging Face rows; 3/3 official pages fresh.
 - Claude / Anthropic: 34 OpenRouter rows; 0 official Hugging Face rows; 3/3 official pages fresh.
 - Kimi / Moonshot AI: 7 OpenRouter rows; 20 official Hugging Face rows; 10/10 official pages fresh.
-- GLM / Z.ai: 23 OpenRouter rows; 60 official Hugging Face rows; 2/2 official pages fresh.
+- GLM / Z.ai: 22 OpenRouter rows; 60 official Hugging Face rows; 2/2 official pages fresh.
 - Mistral: 19 OpenRouter rows; 60 official Hugging Face rows; 3/3 official pages fresh.
 - MiMo / Xiaomi: 4 OpenRouter rows; 30 official Hugging Face rows; 3/3 official pages fresh.
 
