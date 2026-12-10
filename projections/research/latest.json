@@ -4,16 +4,16 @@
     "suppressed" : [ {
       "id" : "portwatch/chokepoint4",
       "reason" : "cooldown",
-      "request-id" : "research-10c7ee0b0973a200f1e282a9b07e92665048e9b23cb7fc604518e3764329fd9c"
+      "request-id" : "research-360f1ad34f65369f92495e6bd23e15893572f21601340374c0da378d1e0d9c71"
     }, {
       "id" : "portwatch/chokepoint6",
       "reason" : "cooldown",
-      "request-id" : "research-4f51e806cc7322fbf8751f285fb8cfa72f162860e7c3a7f3f7236ab25dcba657"
+      "request-id" : "research-e1b64558fbcd941a48561b7330faa761f2b385b326ea9c16aaaaad54a123cbc6"
     } ]
   },
-  "as-of" : "2026-12-08T23:37:33.936677285Z",
+  "as-of" : "2026-12-10T03:14:37.215741240Z",
   "assessments" : [ {
-    "chart-kind" : "series",
+    "chart-kind" : "freshness",
     "comparison" : {
       "approved?" : false,
       "lower" : 43.0,
@@ -22,7 +22,7 @@
       "value" : 46.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint4",
-    "flags" : [ "displaced", "regime-unknown", "unexplained" ],
+    "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
     "id" : "portwatch/chokepoint4",
     "label" : "Bab el-Mandeb Strait visible vessel passages",
     "latest" : 26,
@@ -113,19 +113,19 @@
       "value" : 26
     } ],
     "points" : 14,
-    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
-    "rank" : 4,
+    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+    "rank" : 0,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-10c7ee0b0973a200f1e282a9b07e92665048e9b23cb7fc604518e3764329fd9c",
+    "request-id" : "research-360f1ad34f65369f92495e6bd23e15893572f21601340374c0da378d1e0d9c71",
     "research?" : true,
-    "source-age-days" : 2,
+    "source-age-days" : 4,
     "spread-relative" : 0.4690721649484536,
     "unit" : "vessels/day"
   }, {
-    "chart-kind" : "series",
+    "chart-kind" : "freshness",
     "comparison" : {
       "approved?" : false,
       "lower" : 54.5,
@@ -134,7 +134,7 @@
       "value" : 68.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint6",
-    "flags" : [ "displaced", "noisy", "regime-unknown", "unexplained" ],
+    "flags" : [ "displaced", "noisy", "regime-unknown", "stale", "unexplained" ],
     "id" : "portwatch/chokepoint6",
     "label" : "Strait of Hormuz visible vessel passages",
     "latest" : 2,
@@ -225,19 +225,19 @@
       "value" : 2
     } ],
     "points" : 14,
-    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
-    "rank" : 1,
+    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+    "rank" : 0,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-4f51e806cc7322fbf8751f285fb8cfa72f162860e7c3a7f3f7236ab25dcba657",
+    "request-id" : "research-e1b64558fbcd941a48561b7330faa761f2b385b326ea9c16aaaaad54a123cbc6",
     "research?" : true,
-    "source-age-days" : 2,
+    "source-age-days" : 4,
     "spread-relative" : 3.161290322580645,
     "unit" : "vessels/day"
   } ],
-  "chart-path" : "charts/research/2026-12-08-83f3a5a4a1e15879.svg",
+  "chart-path" : "charts/research/2026-12-10-a32d21381df38ee3.svg",
   "history" : [ {
     "day" : 20778,
     "id" : "portwatch/chokepoint6",
@@ -324,7 +324,7 @@
     "status" : "failed"
   } ],
   "lead" : {
-    "chart-kind" : "series",
+    "chart-kind" : "freshness",
     "comparison" : {
       "approved?" : false,
       "lower" : 43.0,
@@ -333,7 +333,7 @@
       "value" : 46.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint4",
-    "flags" : [ "displaced", "regime-unknown", "unexplained" ],
+    "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
     "id" : "portwatch/chokepoint4",
     "label" : "Bab el-Mandeb Strait visible vessel passages",
     "latest" : 26,
@@ -424,15 +424,15 @@
       "value" : 26
     } ],
     "points" : 14,
-    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
-    "rank" : 4,
+    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
+    "rank" : 0,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-10c7ee0b0973a200f1e282a9b07e92665048e9b23cb7fc604518e3764329fd9c",
+    "request-id" : "research-360f1ad34f65369f92495e6bd23e15893572f21601340374c0da378d1e0d9c71",
     "research?" : true,
-    "source-age-days" : 2,
+    "source-age-days" : 4,
     "spread-relative" : 0.4690721649484536,
     "unit" : "vessels/day"
   },
@@ -440,11 +440,11 @@
     "event-admission" : "pending",
     "event-host" : "foresight",
     "input-refs" : [ {
-      "digest" : "5fbd6df90a6ef3e0810eb54c13ec602f0831b117294105b0b05173ae03f22665",
+      "digest" : "e5490a87bf68576a58ed2c595b1fc8d85ba6e3098d84e8174cba0c7c50223413",
       "lineage/mode" : "direct-source-snapshot",
       "path" : "projections/portwatch/latest.edn",
       "source/id" : "source/imf-portwatch",
-      "source/retrieved-at" : "2026-12-08T23:37:00.830490483Z"
+      "source/retrieved-at" : "2026-12-10T03:14:18.110930981Z"
     } ],
     "ledger-backed?" : false,
     "mode" : "source-evidence-bundles"
