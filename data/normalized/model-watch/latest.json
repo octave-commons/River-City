@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-09T00:22:01.853Z",
+  "observed_at": "2026-12-10T04:41:01.208Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -5762,8 +5762,8 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.660Z",
-          "content_digest": "264626d7a30fb2cd4d4b2474c73d12eadeade82423262db0ac53e51391295df3",
+          "observed_at": "2026-12-10T04:41:00.117Z",
+          "content_digest": "e113f091ce7060c814f72797c8394eb3deb5bca3a39fd8bfd7962abb3ba85f06",
           "facts_digest": "b60de773aaabbf79a52faca1101789885f5517e9c274ddf50ca6c207e96458b3",
           "facts": [
             "* flex remains available on the models listed here as we wind down the beta. we won’t be adding flex to new models. we’ll publish the retirement date in the flex processing guide once confirmed.",
@@ -5780,7 +5780,7 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.619Z",
+          "observed_at": "2026-12-10T04:41:00.184Z",
           "content_digest": "5f1bb8518e6b82ed76bc944cd657aa90bf1124f0af5d0393494f0469300e7540",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
@@ -5792,8 +5792,8 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.646Z",
-          "content_digest": "d7a6575260329b551c4eb98970a41c93edda6c30dfc0fe058cdbd17d09d7f1a1",
+          "observed_at": "2026-12-10T04:41:00.195Z",
+          "content_digest": "bb664ab7b5dc5b1180c4aa706451328894f92978f431d9504b00a54872c41cd7",
           "facts_digest": "e80cc109c4be341b8c53b8f0fbf40d8e3e7e5bde8cec14a1d9c682fd1a6755e7",
           "facts": [
             "active. you can use the model through the api. openai hasn’t announced its retirement.",
@@ -7222,8 +7222,8 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.813Z",
-          "content_digest": "e03860cf5fce606000e4231ea54f48099f53b2ddf6fa9f7d4e5aa53d9eb54fbf",
+          "observed_at": "2026-12-10T04:41:00.304Z",
+          "content_digest": "bd57034daa5aaa73cfc351b5f3b45c1818a8e323988850c597a97064b66832e3",
           "facts_digest": "9fe4725b7aff5e4dfca40c3acea528633e1e7e05d99dbc270cc79e0971fb73b2",
           "facts": [
             "$0.01 usd per ccu (fixed; discounts apply at token-to-ccu conversion, not to the ccu price)",
@@ -7255,8 +7255,8 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.936Z",
-          "content_digest": "070cd125f46ed1cd425e9ef56cd2e5aef314910cdf21c984179277ff5f69fd99",
+          "observed_at": "2026-12-10T04:41:00.793Z",
+          "content_digest": "275377b72bba925dbc83bcb38c715e72f9b5020abf7b7ea0ce33cd1bcc424a05",
           "facts_digest": "edb02ae50e2bab5c4f0ba2d266147b9d5f903d3da4ed77971538ff0ed5214d4c",
           "facts": [
             "active : the model is available for use, open to new adopters, and not scheduled for retirement.",
@@ -7277,8 +7277,8 @@
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.831Z",
-          "content_digest": "4f30fd7d65998b1097aea02c3059e52cff1eb7e7f792b2ff3afffd5e70dcabaa",
+          "observed_at": "2026-12-10T04:41:00.538Z",
+          "content_digest": "9fe7bf979fe00a8f18e39d5630a0501f0c9a8c61aa951ee8a36e83a230a513b7",
           "facts_digest": "28ba71e8559301c2d19fe2c7b09e2b9598b56cbd57427aa9cd6d9fe1cdf4646c",
           "facts": [
             "claude fable 5 and claude mythos 5 use the tokenizer introduced with claude opus 4.7. compared to models before claude opus 4.7, the same text produces roughly 30% more tokens. the exact increase depends on the content and workload shape. use the token counting api with model: \"claude-fable-5\" to measure your prompts under the new tokenizer. see token counts on claude fable and claude mythos models .",
@@ -8155,7 +8155,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.314Z",
+          "observed_at": "2026-12-10T04:41:00.933Z",
           "content_digest": "756ab29730e74456193c4be77c4bf6720337e62ea7a82ea980246cab0fc322cb",
           "facts_digest": "f278c1e63f791af9658632394c7d8bf1d79fee27dcb6e7f355266db9bfa93bef",
           "facts": [
@@ -8167,7 +8167,7 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.330Z",
+          "observed_at": "2026-12-10T04:41:00.843Z",
           "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8197,7 +8197,7 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.400Z",
+          "observed_at": "2026-12-10T04:41:00.731Z",
           "content_digest": "4dc8d733ed14d37df9cb6e0a732c07dacefd2e892425fb206a8d8d389b71ab19",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8212,7 +8212,7 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.331Z",
+          "observed_at": "2026-12-10T04:41:00.705Z",
           "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8242,7 +8242,7 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.329Z",
+          "observed_at": "2026-12-10T04:41:00.718Z",
           "content_digest": "4dc8d733ed14d37df9cb6e0a732c07dacefd2e892425fb206a8d8d389b71ab19",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8257,7 +8257,7 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.330Z",
+          "observed_at": "2026-12-10T04:41:00.717Z",
           "content_digest": "9e2fb91c69addc91752166a15f4b90e53f0c0a424485786c27f400a29c3cb95c",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
@@ -8268,7 +8268,7 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.853Z",
+          "observed_at": "2026-12-10T04:41:00.714Z",
           "content_digest": "397449b74cc111c241eb37b9d0be51993689d2132b52d23742f5c143bebcc54d",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
@@ -8281,7 +8281,7 @@
           "id": "kimi-discovered-a1c2dd14d3",
           "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.715Z",
+          "observed_at": "2026-12-10T04:41:00.728Z",
           "content_digest": "2cb422f95d223fbbe14f952718e607ccc1ef23075eb11f2d16379284bb6c0ec1",
           "facts_digest": "51c1bfbd723b0c41fd2c9873c367720315de71715b5312bf762daf622e41a7b3",
           "facts": [
@@ -8292,7 +8292,7 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.348Z",
+          "observed_at": "2026-12-10T04:41:00.759Z",
           "content_digest": "48d3930270ebb2a80df336a0b4dfeee7a014545ba1133a5059f664eb549ba545",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
@@ -8303,7 +8303,7 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.340Z",
+          "observed_at": "2026-12-10T04:41:00.714Z",
           "content_digest": "3e7f416da2857c6e04973083340fbf5dfa6be5581dce085c14bae3b64c0999e5",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
@@ -8717,10 +8717,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 1.4,
-            "cached_input": 0.26,
+            "input": 0.9394,
+            "cached_input": 0.17446,
             "cache_write": null,
-            "output": 4.4
+            "output": 2.9524
           },
           "hugging_face_id": "zai-org/GLM-5.1",
           "expiration_date": null,
@@ -8762,10 +8762,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.85,
-            "cached_input": 0.085,
+            "input": 0.94,
+            "cached_input": 0.141,
             "cache_write": null,
-            "output": 2.75
+            "output": 2.95
           },
           "hugging_face_id": "zai-org/GLM-5.1",
           "expiration_date": null,
@@ -10646,8 +10646,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.783Z",
-          "content_digest": "73d0dc7aff3ccec9c3b343a8ee8f364c1cc9a7d88518ba75cecdb8c2b3e41445",
+          "observed_at": "2026-12-10T04:41:00.362Z",
+          "content_digest": "7530d930910770877f48a9b2ccba41b0c375ed461326323b8007d84b3362de43",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10658,8 +10658,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.791Z",
-          "content_digest": "742055c355baf46ba931f805fdcad09b0aa92be2fe2ffa6c340a2b0bac6334e5",
+          "observed_at": "2026-12-10T04:41:00.357Z",
+          "content_digest": "c318ff79574d64787e26bde9e82eeb47df07afa0ff859a42b1d30fa7c75a8b4c",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -13503,7 +13503,7 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.775Z",
+          "observed_at": "2026-12-10T04:41:00.447Z",
           "content_digest": "17aa1b92c63060648a722c13bcab829ea5500e2248e8053b82a2cddaa567180b",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
@@ -13514,7 +13514,7 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.802Z",
+          "observed_at": "2026-12-10T04:41:00.455Z",
           "content_digest": "a9c0a727f3a4d1832b9c178498894c8517bfad86a02766f29eb1203c3f2b89ce",
           "facts_digest": "5a0005316ea111a7d803cb38a4e7fe7d678d0b963dabcf6e2396212718a563b6",
           "facts": [
@@ -13527,7 +13527,7 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:00.767Z",
+          "observed_at": "2026-12-10T04:41:00.433Z",
           "content_digest": "f4a305292594dc710b1adb95fd028d8824f337147b6a818c15aa82ff78b0d183",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
@@ -13568,7 +13568,6 @@
             "logprobs",
             "max_tokens",
             "min_p",
-            "parallel_tool_calls",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -14441,7 +14440,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.686Z",
+          "observed_at": "2026-12-10T04:41:01.112Z",
           "content_digest": "452b80e0e31e0b12e82305241290dc00886b8f6b51d0cebea29dd72cd9ecee97",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14452,7 +14451,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.690Z",
+          "observed_at": "2026-12-10T04:41:01.127Z",
           "content_digest": "735f6907321c6cf944942eb33364eb71b6743977c9e24a6c67aafb7c67f9c8c2",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14477,8 +14476,8 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-09T00:22:01.713Z",
-          "content_digest": "8454cb2607e59a9f016ae97d94920b8046f1fc2559c64bd14bf371944e015986",
+          "observed_at": "2026-12-10T04:41:01.208Z",
+          "content_digest": "c388a45ddb1f16d041565ad6a5f151513e98ea618d5165998ce240cad156ad5f",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
             "by optimizing cot generation strategies, the consumption of redundant tokens has been significantly reduced. in benchmarks such as aime25 and hmmt, the average generation length has decreased by 13% to 30% . this effectively lowers latency and token costs while maintaining model performance.",
