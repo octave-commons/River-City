@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-10T04:41:01.208Z",
+  "observed_at": "2026-12-11T06:49:42.480Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -117,7 +117,7 @@
           ],
           "pricing": {
             "input": 0.2,
-            "cached_input": 0.05,
+            "cached_input": null,
             "cache_write": null,
             "output": 0.8
           },
@@ -193,7 +193,7 @@
           ],
           "pricing": {
             "input": 1,
-            "cached_input": 0.25,
+            "cached_input": null,
             "cache_write": null,
             "output": 4
           },
@@ -517,7 +517,7 @@
           ],
           "pricing": {
             "input": 0.075,
-            "cached_input": 0.0375,
+            "cached_input": null,
             "cache_write": null,
             "output": 0.3
           },
@@ -563,7 +563,7 @@
           ],
           "pricing": {
             "input": 1.25,
-            "cached_input": 0.625,
+            "cached_input": null,
             "cache_write": null,
             "output": 5
           },
@@ -2092,7 +2092,7 @@
           "pricing": {
             "input": 0.1,
             "cached_input": 0.01,
-            "cache_write": null,
+            "cache_write": 0.125,
             "output": 0.6
           },
           "hugging_face_id": null,
@@ -2132,7 +2132,7 @@
           "pricing": {
             "input": 0.1,
             "cached_input": 0.01,
-            "cache_write": null,
+            "cache_write": 0.125,
             "output": 0.6
           },
           "hugging_face_id": null,
@@ -2416,7 +2416,7 @@
           "pricing": {
             "input": 1,
             "cached_input": 0.1,
-            "cache_write": null,
+            "cache_write": 1.25,
             "output": 6
           },
           "hugging_face_id": null,
@@ -2456,7 +2456,7 @@
           "pricing": {
             "input": 1,
             "cached_input": 0.1,
-            "cache_write": null,
+            "cache_write": 1.25,
             "output": 6
           },
           "hugging_face_id": null,
@@ -4056,7 +4056,7 @@
           ],
           "pricing": {
             "input": 1,
-            "cached_input": 0.25,
+            "cached_input": null,
             "cache_write": null,
             "output": 4
           },
@@ -5762,8 +5762,8 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.117Z",
-          "content_digest": "e113f091ce7060c814f72797c8394eb3deb5bca3a39fd8bfd7962abb3ba85f06",
+          "observed_at": "2026-12-11T06:49:41.168Z",
+          "content_digest": "2616f5c1aec06224f7d74ed2a64998d4b4834d08c2c7d58870266ca581564251",
           "facts_digest": "b60de773aaabbf79a52faca1101789885f5517e9c274ddf50ca6c207e96458b3",
           "facts": [
             "* flex remains available on the models listed here as we wind down the beta. we won’t be adding flex to new models. we’ll publish the retirement date in the flex processing guide once confirmed.",
@@ -5780,7 +5780,7 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.184Z",
+          "observed_at": "2026-12-11T06:49:41.091Z",
           "content_digest": "5f1bb8518e6b82ed76bc944cd657aa90bf1124f0af5d0393494f0469300e7540",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
@@ -5792,8 +5792,8 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.195Z",
-          "content_digest": "bb664ab7b5dc5b1180c4aa706451328894f92978f431d9504b00a54872c41cd7",
+          "observed_at": "2026-12-11T06:49:41.146Z",
+          "content_digest": "7007e4e5a68e7cb8b94d53e48f3d71e9019363db29a317f5e554d48af50ddbc3",
           "facts_digest": "e80cc109c4be341b8c53b8f0fbf40d8e3e7e5bde8cec14a1d9c682fd1a6755e7",
           "facts": [
             "active. you can use the model through the api. openai hasn’t announced its retirement.",
@@ -7222,8 +7222,8 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.304Z",
-          "content_digest": "bd57034daa5aaa73cfc351b5f3b45c1818a8e323988850c597a97064b66832e3",
+          "observed_at": "2026-12-11T06:49:41.255Z",
+          "content_digest": "ff2e59669285979b3cd918ef223214629ce6b4f6551b5a5f877bd9db12a1d463",
           "facts_digest": "9fe4725b7aff5e4dfca40c3acea528633e1e7e05d99dbc270cc79e0971fb73b2",
           "facts": [
             "$0.01 usd per ccu (fixed; discounts apply at token-to-ccu conversion, not to the ccu price)",
@@ -7255,7 +7255,7 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.793Z",
+          "observed_at": "2026-12-11T06:49:41.592Z",
           "content_digest": "275377b72bba925dbc83bcb38c715e72f9b5020abf7b7ea0ce33cd1bcc424a05",
           "facts_digest": "edb02ae50e2bab5c4f0ba2d266147b9d5f903d3da4ed77971538ff0ed5214d4c",
           "facts": [
@@ -7277,8 +7277,8 @@
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.538Z",
-          "content_digest": "9fe7bf979fe00a8f18e39d5630a0501f0c9a8c61aa951ee8a36e83a230a513b7",
+          "observed_at": "2026-12-11T06:49:41.269Z",
+          "content_digest": "bf1648223cffc2232f435e1e33b66644147a52dbf45bcb9358970c98ba7083bd",
           "facts_digest": "28ba71e8559301c2d19fe2c7b09e2b9598b56cbd57427aa9cd6d9fe1cdf4646c",
           "facts": [
             "claude fable 5 and claude mythos 5 use the tokenizer introduced with claude opus 4.7. compared to models before claude opus 4.7, the same text produces roughly 30% more tokens. the exact increase depends on the content and workload shape. use the token counting api with model: \"claude-fable-5\" to measure your prompts under the new tokenizer. see token counts on claude fable and claude mythos models .",
@@ -8155,7 +8155,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.933Z",
+          "observed_at": "2026-12-11T06:49:42.480Z",
           "content_digest": "756ab29730e74456193c4be77c4bf6720337e62ea7a82ea980246cab0fc322cb",
           "facts_digest": "f278c1e63f791af9658632394c7d8bf1d79fee27dcb6e7f355266db9bfa93bef",
           "facts": [
@@ -8167,8 +8167,8 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.843Z",
-          "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
+          "observed_at": "2026-12-11T06:49:42.381Z",
+          "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
             "## deprecated models",
@@ -8197,8 +8197,8 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.731Z",
-          "content_digest": "4dc8d733ed14d37df9cb6e0a732c07dacefd2e892425fb206a8d8d389b71ab19",
+          "observed_at": "2026-12-11T06:49:42.382Z",
+          "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
             "* the `kimi-k2.5` and all `moonshot-v1` series models (including `-vision-preview` and `moonshot-v1-auto`) were retired across all platforms. calls to these models now return a 404 \"model not found\" error. please migrate to [kimi k3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart.md).",
@@ -8212,8 +8212,8 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.705Z",
-          "content_digest": "6612f2c2c580a45832c2a441a01f2860da11ea192b4090cd33a6ebcf2a062f5d",
+          "observed_at": "2026-12-11T06:49:42.381Z",
+          "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
             "## deprecated models",
@@ -8242,8 +8242,8 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.718Z",
-          "content_digest": "4dc8d733ed14d37df9cb6e0a732c07dacefd2e892425fb206a8d8d389b71ab19",
+          "observed_at": "2026-12-11T06:49:42.383Z",
+          "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
             "* the `kimi-k2.5` and all `moonshot-v1` series models (including `-vision-preview` and `moonshot-v1-auto`) were retired across all platforms. calls to these models now return a 404 \"model not found\" error. please migrate to [kimi k3](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart.md).",
@@ -8257,8 +8257,8 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.717Z",
-          "content_digest": "9e2fb91c69addc91752166a15f4b90e53f0c0a424485786c27f400a29c3cb95c",
+          "observed_at": "2026-12-11T06:49:42.400Z",
+          "content_digest": "6ecd4f62de4b555f730508415ccca2a5779f9ecb3c4656063c31acfd5c9b9e3e",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
             "batch api inference costs **60%** of the standard model price, making it well suited for large-scale tasks that do not require real-time responses."
@@ -8268,8 +8268,8 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.714Z",
-          "content_digest": "397449b74cc111c241eb37b9d0be51993689d2132b52d23742f5c143bebcc54d",
+          "observed_at": "2026-12-11T06:49:42.402Z",
+          "content_digest": "52e4e02f531b30fc9d74f9cad9289fe26abd72baf1ac2105e4881ea81992bb79",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
             "**[batch api inference](https://platform.kimi.ai/docs/pricing/batch.md)**: `kimi-k3.1-pro` and `kimi-k3` support batch inference for large-scale tasks that do not require real-time responses, billed at 60% of the standard price.",
@@ -8281,8 +8281,8 @@
           "id": "kimi-discovered-a1c2dd14d3",
           "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.728Z",
-          "content_digest": "2cb422f95d223fbbe14f952718e607ccc1ef23075eb11f2d16379284bb6c0ec1",
+          "observed_at": "2026-12-11T06:49:42.415Z",
+          "content_digest": "423d36400358a07c86f91aa03e1fdc01869e0f7d8eeef87ac41666680724156c",
           "facts_digest": "51c1bfbd723b0c41fd2c9873c367720315de71715b5312bf762daf622e41a7b3",
           "facts": [
             "**total cost = sandbox runtime (hours) × \\$0.02/hour + model inference costs + σ(plugin requests × plugin unit price)**"
@@ -8292,8 +8292,8 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.759Z",
-          "content_digest": "48d3930270ebb2a80df336a0b4dfeee7a014545ba1133a5059f664eb549ba545",
+          "observed_at": "2026-12-11T06:49:42.399Z",
+          "content_digest": "f5ef9c71401a8f43d15865273efcbb407b885eeaed8a052dcb1b6a568eadd586",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
             "* to prevent abuse, a minimum recharge of \\$1 is required to start using the api; when your cumulative recharge reaches \\$5, you receive a \\$5 voucher."
@@ -8303,8 +8303,8 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.714Z",
-          "content_digest": "3e7f416da2857c6e04973083340fbf5dfa6be5581dce085c14bae3b64c0999e5",
+          "observed_at": "2026-12-11T06:49:42.388Z",
+          "content_digest": "9baa248e5a26a94d674be60838072a610b9e1c6116b21a827430c190fcc97b6b",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -9227,6 +9227,7 @@
             "response_format",
             "seed",
             "stop",
+            "strict_tool_schemas",
             "structured_outputs",
             "temperature",
             "tool_choice",
@@ -10646,8 +10647,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.362Z",
-          "content_digest": "7530d930910770877f48a9b2ccba41b0c375ed461326323b8007d84b3362de43",
+          "observed_at": "2026-12-11T06:49:41.345Z",
+          "content_digest": "7b7ad1174ce3a853e54ddb3c6215e3d29d31c90a58319fc275b266b9676f2723",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10658,8 +10659,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.357Z",
-          "content_digest": "c318ff79574d64787e26bde9e82eeb47df07afa0ff859a42b1d30fa7c75a8b4c",
+          "observed_at": "2026-12-11T06:49:41.352Z",
+          "content_digest": "6a00c8450a08bb6d865cfc29792910b6f32ee4662cff47d73e0750d01465c599",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -10938,6 +10939,7 @@
             "temperature",
             "tool_choice",
             "tools",
+            "top_k",
             "top_p"
           ],
           "pricing": {
@@ -13503,8 +13505,8 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.447Z",
-          "content_digest": "17aa1b92c63060648a722c13bcab829ea5500e2248e8053b82a2cddaa567180b",
+          "observed_at": "2026-12-11T06:49:41.411Z",
+          "content_digest": "bdd810079ee38eeb834a3b4a31745658ba79117c79147d06334c2c8f346541e9",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
             "regional inference (+10%)"
@@ -13514,8 +13516,8 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.455Z",
-          "content_digest": "a9c0a727f3a4d1832b9c178498894c8517bfad86a02766f29eb1203c3f2b89ce",
+          "observed_at": "2026-12-11T06:49:41.425Z",
+          "content_digest": "3210fe2c97caa80d5fccf2ca07be3620302e11a1edd20d58b614050e5914d30b",
           "facts_digest": "5a0005316ea111a7d803cb38a4e7fe7d678d0b963dabcf6e2396212718a563b6",
           "facts": [
             "deprecated & retired models",
@@ -13527,8 +13529,8 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:00.433Z",
-          "content_digest": "f4a305292594dc710b1adb95fd028d8824f337147b6a818c15aa82ff78b0d183",
+          "observed_at": "2026-12-11T06:49:41.379Z",
+          "content_digest": "b43d541370cce2de48c228676ad1d539643ff9b95ede44c210c14fae22eac641",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
             "deprecation is announced as soon as a replacement model is available. the replacement can be in general availability or public preview.",
@@ -14440,7 +14442,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:01.112Z",
+          "observed_at": "2026-12-11T06:49:42.208Z",
           "content_digest": "452b80e0e31e0b12e82305241290dc00886b8f6b51d0cebea29dd72cd9ecee97",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14451,7 +14453,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:01.127Z",
+          "observed_at": "2026-12-11T06:49:42.211Z",
           "content_digest": "735f6907321c6cf944942eb33364eb71b6743977c9e24a6c67aafb7c67f9c8c2",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14476,7 +14478,7 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-10T04:41:01.208Z",
+          "observed_at": "2026-12-11T06:49:42.251Z",
           "content_digest": "c388a45ddb1f16d041565ad6a5f151513e98ea618d5165998ce240cad156ad5f",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
