@@ -1,6 +1,6 @@
 # River City Daily: PortWatch
 
-![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-10-a32d21381df38ee3.svg)
+![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-11-9253a9515a7bc32c.svg)
 
 **Establishes:** Canonical measurement coverage is too old, invalid, or insufficient for a current trend claim.
 
@@ -8,7 +8,7 @@
 
 **Question:** Does a newer independent observation confirm or contradict the last measured level?
 
-**Diagnostic flags:** displaced, regime-unknown, stale, unexplained. Source age: 4 days.
+**Diagnostic flags:** displaced, regime-unknown, stale, unexplained. Source age: 5 days.
 
 Research attempts this report: 0; retained attempts: 14. Suppressed: [{:id "portwatch/chokepoint4", :reason :cooldown} {:id "portwatch/chokepoint6", :reason :cooldown}].
 
@@ -17,7 +17,7 @@ Retained research: [`portwatch/chokepoint6` failed](../../data/research/research
 
 Literature metadata supplies leads, not verified experimental findings. Null searches remain valid; failed searches remain failures. Proposed indicators/tests do not modify production definitions. Foresight/Clio event admission is explicitly pending.
 
-Generated: `2026-12-10T03:14:36.989035346Z`
+Generated: `2026-12-11T05:57:00.355505070Z`
 
 Source coverage through: `2026-12-06`
 
