@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-11T06:49:42.480Z",
+  "observed_at": "2026-12-12T06:47:31.302Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -592,7 +592,6 @@
           "supported_parameters": [
             "include_reasoning",
             "max_completion_tokens",
-            "max_tokens",
             "reasoning",
             "reasoning_effort",
             "response_format",
@@ -609,49 +608,7 @@
             "output": 10
           },
           "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-image",
-          "canonical_slug": "openai/gpt-5-image",
-          "name": "OpenAI: GPT-5 Image",
-          "created": 1760447986,
-          "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "image",
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "logprobs",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "temperature",
-            "top_logprobs",
-            "top_p",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 10,
-            "cached_input": 1.25,
-            "cache_write": null,
-            "output": 10
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
+          "expiration_date": null,
           "benchmark_score": null,
           "variant": false
         },
@@ -663,7 +620,7 @@
           "created": 1754587407,
           "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
           "context_length": 400000,
-          "max_output_tokens": 128000,
+          "max_output_tokens": 360000,
           "input_modalities": [
             "file",
             "image",
@@ -675,7 +632,6 @@
           "supported_parameters": [
             "include_reasoning",
             "max_completion_tokens",
-            "max_tokens",
             "reasoning",
             "reasoning_effort",
             "response_format",
@@ -687,54 +643,14 @@
           ],
           "pricing": {
             "input": 0.25,
-            "cached_input": 0.025,
+            "cached_input": 0.03,
             "cache_write": null,
             "output": 2
           },
           "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
+          "expiration_date": null,
           "benchmark_score": null,
           "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-mini:batch",
-          "canonical_slug": "openai/gpt-5-mini-2025-08-07",
-          "name": "OpenAI: GPT-5 Mini (batch)",
-          "created": 1754587407,
-          "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 0.125,
-            "cached_input": 0.0125,
-            "cache_write": null,
-            "output": 1
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
         },
         {
           "provider": "openai",
@@ -744,7 +660,7 @@
           "created": 1754587402,
           "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
           "context_length": 400000,
-          "max_output_tokens": 128000,
+          "max_output_tokens": 360000,
           "input_modalities": [
             "file",
             "image",
@@ -756,7 +672,6 @@
           "supported_parameters": [
             "include_reasoning",
             "max_completion_tokens",
-            "max_tokens",
             "reasoning",
             "reasoning_effort",
             "response_format",
@@ -768,174 +683,14 @@
           ],
           "pricing": {
             "input": 0.05,
-            "cached_input": 0.005,
+            "cached_input": 0.01,
             "cache_write": null,
             "output": 0.4
           },
           "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
+          "expiration_date": null,
           "benchmark_score": null,
           "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-nano:batch",
-          "canonical_slug": "openai/gpt-5-nano-2025-08-07",
-          "name": "OpenAI: GPT-5 Nano (batch)",
-          "created": 1754587402,
-          "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 0.025,
-            "cached_input": 0.0025,
-            "cache_write": null,
-            "output": 0.2
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-pro",
-          "canonical_slug": "openai/gpt-5-pro-2025-10-06",
-          "name": "OpenAI: GPT-5 Pro",
-          "created": 1759776663,
-          "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 15,
-            "cached_input": null,
-            "cache_write": null,
-            "output": 120
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5-pro:batch",
-          "canonical_slug": "openai/gpt-5-pro-2025-10-06",
-          "name": "OpenAI: GPT-5 Pro (batch)",
-          "created": 1759776663,
-          "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 7.5,
-            "cached_input": null,
-            "cache_write": null,
-            "output": 60
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
-        },
-        {
-          "provider": "openai",
-          "id": "openai/gpt-5:batch",
-          "canonical_slug": "openai/gpt-5-2025-08-07",
-          "name": "OpenAI: GPT-5 (batch)",
-          "created": 1754587413,
-          "description": "GPT-5 is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and accuracy...",
-          "context_length": 400000,
-          "max_output_tokens": 128000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools",
-            "verbosity"
-          ],
-          "pricing": {
-            "input": 0.625,
-            "cached_input": 0.0625,
-            "cache_write": null,
-            "output": 5
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
         },
         {
           "provider": "openai",
@@ -3600,6 +3355,88 @@
         },
         {
           "provider": "openai",
+          "id": "openai/gpt-6.3-astra",
+          "canonical_slug": "openai/gpt-6.3-astra-20261211",
+          "name": "OpenAI: GPT-6.3 Astra",
+          "created": 1796996550,
+          "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+          "context_length": 1050000,
+          "max_output_tokens": 128000,
+          "input_modalities": [
+            "audio",
+            "file",
+            "image",
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "pricing": {
+            "input": 8,
+            "cached_input": 0.4,
+            "cache_write": 10,
+            "output": 40
+          },
+          "hugging_face_id": null,
+          "expiration_date": null,
+          "benchmark_score": 64,
+          "variant": false
+        },
+        {
+          "provider": "openai",
+          "id": "openai/gpt-6.3-astra:batch",
+          "canonical_slug": "openai/gpt-6.3-astra-20261211",
+          "name": "OpenAI: GPT-6.3 Astra (batch)",
+          "created": 1796996550,
+          "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+          "context_length": 1050000,
+          "max_output_tokens": 128000,
+          "input_modalities": [
+            "audio",
+            "file",
+            "image",
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "pricing": {
+            "input": 4,
+            "cached_input": 0.2,
+            "cache_write": 5,
+            "output": 20
+          },
+          "hugging_face_id": null,
+          "expiration_date": null,
+          "benchmark_score": 64,
+          "variant": true
+        },
+        {
+          "provider": "openai",
           "id": "openai/gpt-audio",
           "canonical_slug": "openai/gpt-audio",
           "name": "OpenAI: GPT Audio",
@@ -3950,120 +3787,6 @@
           "expiration_date": null,
           "benchmark_score": null,
           "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/o3",
-          "canonical_slug": "openai/o3-2025-04-16",
-          "name": "OpenAI: o3",
-          "created": 1744823457,
-          "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-          "context_length": 200000,
-          "max_output_tokens": 100000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools"
-          ],
-          "pricing": {
-            "input": 2,
-            "cached_input": 0.5,
-            "cache_write": null,
-            "output": 8
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/o3-pro",
-          "canonical_slug": "openai/o3-pro-2025-06-10",
-          "name": "OpenAI: o3 Pro",
-          "created": 1749598352,
-          "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-          "context_length": 200000,
-          "max_output_tokens": 100000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools"
-          ],
-          "pricing": {
-            "input": 20,
-            "cached_input": null,
-            "cache_write": null,
-            "output": 80
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": false
-        },
-        {
-          "provider": "openai",
-          "id": "openai/o3:batch",
-          "canonical_slug": "openai/o3-2025-04-16",
-          "name": "OpenAI: o3 (batch)",
-          "created": 1744823457,
-          "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-          "context_length": 200000,
-          "max_output_tokens": 100000,
-          "input_modalities": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "tool_choice",
-            "tools"
-          ],
-          "pricing": {
-            "input": 1,
-            "cached_input": null,
-            "cache_write": null,
-            "output": 4
-          },
-          "hugging_face_id": null,
-          "expiration_date": "2026-12-11",
-          "benchmark_score": null,
-          "variant": true
         }
       ],
       "open_weight_models": [
@@ -5762,17 +5485,16 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.168Z",
-          "content_digest": "2616f5c1aec06224f7d74ed2a64998d4b4834d08c2c7d58870266ca581564251",
-          "facts_digest": "b60de773aaabbf79a52faca1101789885f5517e9c274ddf50ca6c207e96458b3",
+          "observed_at": "2026-12-12T06:47:29.340Z",
+          "content_digest": "94a0ec22c38c8a48b28f8e6d4437817fccf0a238d30c529d8232655fc881a850",
+          "facts_digest": "6934eebe1786d080d1994c115d9c4b605e565023d42cec2569781486ff6a86ce",
           "facts": [
-            "* flex remains available on the models listed here as we wind down the beta. we won’t be adding flex to new models. we’ll publish the retirement date in the flex processing guide once confirmed.",
             "fine-tuned models remain available for inference until their base models are deprecated.",
-            "for gpt‑6.2 astra, gpt‑6.2 sol, gpt‑6.1 terra, and gpt‑6 luna, model token rates for eligible background requests are 30% below standard for the 2‑hour completion window and 40% below standard for the 8‑hour completion window.",
+            "for gpt‑6.3 astra, gpt‑6.2 astra, gpt‑6.2 sol, gpt‑6.1 terra, and gpt‑6 luna, model token rates for eligible background requests are 30% below standard for the 2‑hour completion window and 40% below standard for the 8‑hour completion window.",
             "gpt-4.1-2025-04-14 deprecated",
             "gpt-4.1-mini-2025-04-14 deprecated",
+            "regional processing (data residency) adds 10% for models released on or after march 5, 2026. fedramp adds 10%. for gpt‑6.3 astra, the total premium is 10% when both apply. private inference (alpha) adds 40% to standard token rates and uses confidential computing to help protect prompts and responses during processing.",
             "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026.",
-            "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026. fedramp endpoints are also charged a 10% uplift. priority processing was renamed fast mode on july 30, 2026.",
             "regional processing (data residency) endpoints are charged a 10% uplift for models released on or after march 5, 2026. for standalone fedramp endpoints, gpt-6 rosalind rates are 10% above the corresponding global rates."
           ]
         },
@@ -5780,8 +5502,8 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.091Z",
-          "content_digest": "5f1bb8518e6b82ed76bc944cd657aa90bf1124f0af5d0393494f0469300e7540",
+          "observed_at": "2026-12-12T06:47:29.419Z",
+          "content_digest": "7a04e86908f992a5d0c12aabbe482f1c0444793a79f7dc71cbe1435b9b92e02f",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
             "browse [all models](/api/docs/models/all.md), including deprecated models.",
@@ -5792,9 +5514,9 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.146Z",
-          "content_digest": "7007e4e5a68e7cb8b94d53e48f3d71e9019363db29a317f5e554d48af50ddbc3",
-          "facts_digest": "e80cc109c4be341b8c53b8f0fbf40d8e3e7e5bde8cec14a1d9c682fd1a6755e7",
+          "observed_at": "2026-12-12T06:47:29.427Z",
+          "content_digest": "505cadc279acf4f732d1452fd4a4d43cd2e42253c036aecc134b6c7f900f0939",
+          "facts_digest": "5c524a56875027afbfd70032c45a2a68a76f9f7437de969fd399b1383f392c95",
           "facts": [
             "active. you can use the model through the api. openai hasn’t announced its retirement.",
             "check the documentation regularly for model deprecation updates.",
@@ -5811,12 +5533,14 @@
             "gpt-4-32k-0314 historical price $60.00 / 1m input tokens + $120 / 1m output tokens",
             "gpt-4-32k-0613 historical price $60.00 / 1m input tokens + $120 / 1m output tokens",
             "gpt-4-vision-preview historical price $10.00 / 1m input tokens + $30 / 1m output tokens",
+            "in upcoming deprecations , look for your model id in the affected model column. for a fine-tuned model, use its base model id. if you find a match, check the shutdown date in that row.",
             "model deprecation notice periods",
             "preview models: preview models, identified by preview in the model name, may be retired with much shorter notice, such as 2 weeks. examples include computer-use-preview and gpt-4o-audio-preview . we don’t recommend using preview models for business-critical production workloads unless you can migrate on short notice.",
             "see the gpt-6 migration guide .",
             "specialized variants of generally available models and image generation models: at least 3 months. examples include chat variants such as gpt-5.1-chat-latest , codex variants such as gpt-5.3-codex , and deep research variants such as o3-deep-research .",
             "the june 2023 announcement gave an earliest retirement date of june 13, 2024 for the original chat models. starting january 10, 2024, access was limited to existing users. see the march 2026 shutdown notice for the final shutdown date of gpt-4-0314 .",
             "the june 6, 2024 notice reconfirmed the retirement of gpt-4-32k-0314 . starting june 17, 2024, access to the gpt-4-32k and vision preview models and the gpt-3.5 turbo snapshots announced in november 2023 was limited to existing users. existing fine-tuned models from those gpt-3.5 turbo snapshots were unaffected by that shutdown.",
+            "these lifecycle states describe a model’s availability through the openai api. a retirement notice that covers only chatgpt or codex doesn’t set an api shutdown date.",
             "these notice periods give customers time to evaluate recommended replacement models, test application behavior, and complete migrations before a model is no longer available. in some cases, developers may be able to provision dedicated capacity for continued access after a model’s shutdown date. to explore this option, contact our sales team .",
             "unless safety or compliance concerns require a faster timeline, we provide the following minimum notice periods before model retirement:",
             "we provide advance notice before retiring models so customers have time to plan and migrate. when we announce a model deprecation, we notify customers who are actively using the model by email and document the deprecation on this page."
@@ -7222,8 +6946,8 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.255Z",
-          "content_digest": "ff2e59669285979b3cd918ef223214629ce6b4f6551b5a5f877bd9db12a1d463",
+          "observed_at": "2026-12-12T06:47:29.499Z",
+          "content_digest": "5c3607bb04eb6ac0d66b7ebe608e2e479cbe22302be6e0e13fb4b93af6598b59",
           "facts_digest": "9fe4725b7aff5e4dfca40c3acea528633e1e7e05d99dbc270cc79e0971fb73b2",
           "facts": [
             "$0.01 usd per ccu (fixed; discounts apply at token-to-ccu conversion, not to the ccu price)",
@@ -7255,8 +6979,8 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.592Z",
-          "content_digest": "275377b72bba925dbc83bcb38c715e72f9b5020abf7b7ea0ce33cd1bcc424a05",
+          "observed_at": "2026-12-12T06:47:29.991Z",
+          "content_digest": "e03261b20d7db26729a7c6c0a13ae2489f046ee6ce0bd5523dd984b2f09e30d7",
           "facts_digest": "edb02ae50e2bab5c4f0ba2d266147b9d5f903d3da4ed77971538ff0ed5214d4c",
           "facts": [
             "active : the model is available for use, open to new adopters, and not scheduled for retirement.",
@@ -7277,8 +7001,8 @@
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.269Z",
-          "content_digest": "bf1648223cffc2232f435e1e33b66644147a52dbf45bcb9358970c98ba7083bd",
+          "observed_at": "2026-12-12T06:47:29.548Z",
+          "content_digest": "b74083758735cf648824b4e2debecf2779b8ee100fcf7d3f23242f7da14ec274",
           "facts_digest": "28ba71e8559301c2d19fe2c7b09e2b9598b56cbd57427aa9cd6d9fe1cdf4646c",
           "facts": [
             "claude fable 5 and claude mythos 5 use the tokenizer introduced with claude opus 4.7. compared to models before claude opus 4.7, the same text produces roughly 30% more tokens. the exact increase depends on the content and workload shape. use the token counting api with model: \"claude-fable-5\" to measure your prompts under the new tokenizer. see token counts on claude fable and claude mythos models .",
@@ -7426,10 +7150,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.95,
-            "cached_input": 0.16,
+            "input": 0.65,
+            "cached_input": 0.15,
             "cache_write": null,
-            "output": 4
+            "output": 3.41
           },
           "hugging_face_id": "moonshotai/Kimi-K2.6",
           "expiration_date": null,
@@ -8155,7 +7879,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.480Z",
+          "observed_at": "2026-12-12T06:47:30.668Z",
           "content_digest": "756ab29730e74456193c4be77c4bf6720337e62ea7a82ea980246cab0fc322cb",
           "facts_digest": "f278c1e63f791af9658632394c7d8bf1d79fee27dcb6e7f355266db9bfa93bef",
           "facts": [
@@ -8167,7 +7891,7 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.381Z",
+          "observed_at": "2026-12-12T06:47:31.165Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8197,7 +7921,7 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.382Z",
+          "observed_at": "2026-12-12T06:47:31.172Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8212,7 +7936,7 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.381Z",
+          "observed_at": "2026-12-12T06:47:31.154Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8242,7 +7966,7 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.383Z",
+          "observed_at": "2026-12-12T06:47:31.126Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8257,7 +7981,7 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.400Z",
+          "observed_at": "2026-12-12T06:47:31.165Z",
           "content_digest": "6ecd4f62de4b555f730508415ccca2a5779f9ecb3c4656063c31acfd5c9b9e3e",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
@@ -8268,7 +7992,7 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.402Z",
+          "observed_at": "2026-12-12T06:47:31.302Z",
           "content_digest": "52e4e02f531b30fc9d74f9cad9289fe26abd72baf1ac2105e4881ea81992bb79",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
@@ -8281,7 +8005,7 @@
           "id": "kimi-discovered-a1c2dd14d3",
           "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.415Z",
+          "observed_at": "2026-12-12T06:47:31.190Z",
           "content_digest": "423d36400358a07c86f91aa03e1fdc01869e0f7d8eeef87ac41666680724156c",
           "facts_digest": "51c1bfbd723b0c41fd2c9873c367720315de71715b5312bf762daf622e41a7b3",
           "facts": [
@@ -8292,7 +8016,7 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.399Z",
+          "observed_at": "2026-12-12T06:47:31.130Z",
           "content_digest": "f5ef9c71401a8f43d15865273efcbb407b885eeaed8a052dcb1b6a568eadd586",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
@@ -8303,7 +8027,7 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.388Z",
+          "observed_at": "2026-12-12T06:47:31.163Z",
           "content_digest": "9baa248e5a26a94d674be60838072a610b9e1c6116b21a827430c190fcc97b6b",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
@@ -8763,7 +8487,7 @@
           ],
           "pricing": {
             "input": 0.94,
-            "cached_input": 0.141,
+            "cached_input": 0.17014,
             "cache_write": null,
             "output": 2.95
           },
@@ -8911,10 +8635,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.105,
+            "input": 0.074,
             "cached_input": 0.02,
             "cache_write": null,
-            "output": 0.34
+            "output": 0.24
           },
           "hugging_face_id": "zai-org/GLM-5.3-Flash",
           "expiration_date": null,
@@ -10647,8 +10371,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.345Z",
-          "content_digest": "7b7ad1174ce3a853e54ddb3c6215e3d29d31c90a58319fc275b266b9676f2723",
+          "observed_at": "2026-12-12T06:47:29.578Z",
+          "content_digest": "cd010b8e310fe78982e2213c71d1983a9b759285cc904594a17935ed771c7b98",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10659,8 +10383,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.352Z",
-          "content_digest": "6a00c8450a08bb6d865cfc29792910b6f32ee4662cff47d73e0750d01465c599",
+          "observed_at": "2026-12-12T06:47:29.582Z",
+          "content_digest": "8d83fcec7cd8b1dbad28afcf3b9e22667319775bd51f187e38c412c12d44a253",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -11467,6 +11191,21 @@
         }
       ],
       "open_weight_models": [
+        {
+          "provider": "mistral",
+          "id": "mistralai/AB-UPT",
+          "created_at": "2025-06-23T12:49:09.000Z",
+          "last_modified": "2025-07-31T12:37:44.000Z",
+          "pipeline_tag": null,
+          "library_name": null,
+          "tags": [
+            "arxiv:2502.09692",
+            "emmi-ai",
+            "license:cc-by-nc-4.0",
+            "region:us"
+          ],
+          "parameters": null
+        },
         {
           "provider": "mistral",
           "id": "mistralai/Devstral-2-123B-Instruct-2512",
@@ -12994,75 +12733,6 @@
         },
         {
           "provider": "mistral",
-          "id": "mistralai/Mistral-Nemo-Instruct-FP8-2407",
-          "created_at": "2025-03-21T14:24:45.000Z",
-          "last_modified": "2025-07-28T17:26:56.000Z",
-          "pipeline_tag": null,
-          "library_name": "vllm",
-          "tags": [
-            "base_model:finetune:mistralai/Mistral-Nemo-Base-2407",
-            "base_model:mistralai/Mistral-Nemo-Base-2407",
-            "de",
-            "deploy:azure",
-            "en",
-            "es",
-            "fr",
-            "it",
-            "ja",
-            "license:apache-2.0",
-            "mistral-common",
-            "pt",
-            "region:us",
-            "ru",
-            "vllm",
-            "zh"
-          ],
-          "parameters": null
-        },
-        {
-          "provider": "mistral",
-          "id": "mistralai/Mistral-Small-3.1-24B-Base-2503",
-          "created_at": "2025-03-16T23:31:11.000Z",
-          "last_modified": "2025-07-28T17:25:54.000Z",
-          "pipeline_tag": null,
-          "library_name": "vllm",
-          "tags": [
-            "ar",
-            "bn",
-            "de",
-            "deploy:sagemaker",
-            "en",
-            "es",
-            "fa",
-            "fr",
-            "hi",
-            "id",
-            "it",
-            "ja",
-            "ko",
-            "license:apache-2.0",
-            "mistral-common",
-            "mistral3",
-            "ms",
-            "ne",
-            "pl",
-            "pt",
-            "region:us",
-            "ro",
-            "ru",
-            "safetensors",
-            "sr",
-            "sv",
-            "tr",
-            "uk",
-            "vi",
-            "vllm",
-            "zh"
-          ],
-          "parameters": null
-        },
-        {
-          "provider": "mistral",
           "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
           "created_at": "2025-06-19T17:41:13.000Z",
           "last_modified": "2025-12-22T10:16:55.000Z",
@@ -13226,6 +12896,20 @@
             "vLLM",
             "vi",
             "zh"
+          ],
+          "parameters": null
+        },
+        {
+          "provider": "mistral",
+          "id": "mistralai/NeuralDEM",
+          "created_at": "2025-07-31T11:20:33.000Z",
+          "last_modified": "2026-08-13T06:43:23.000Z",
+          "pipeline_tag": null,
+          "library_name": null,
+          "tags": [
+            "emmi-ai",
+            "license:cc-by-nc-4.0",
+            "region:us"
           ],
           "parameters": null
         },
@@ -13505,8 +13189,8 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.411Z",
-          "content_digest": "bdd810079ee38eeb834a3b4a31745658ba79117c79147d06334c2c8f346541e9",
+          "observed_at": "2026-12-12T06:47:29.681Z",
+          "content_digest": "f251c9c7a24da325e99ff75514269655348448456d16bc06158631c698781c09",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
             "regional inference (+10%)"
@@ -13516,8 +13200,8 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.425Z",
-          "content_digest": "3210fe2c97caa80d5fccf2ca07be3620302e11a1edd20d58b614050e5914d30b",
+          "observed_at": "2026-12-12T06:47:29.691Z",
+          "content_digest": "7b71855a5c0001fbf59b66c7b9d2f298fe0d6e3760e092366d6c06bf233ac53a",
           "facts_digest": "5a0005316ea111a7d803cb38a4e7fe7d678d0b963dabcf6e2396212718a563b6",
           "facts": [
             "deprecated & retired models",
@@ -13529,8 +13213,8 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:41.379Z",
-          "content_digest": "b43d541370cce2de48c228676ad1d539643ff9b95ede44c210c14fae22eac641",
+          "observed_at": "2026-12-12T06:47:29.663Z",
+          "content_digest": "f5a2e82b5cb726136383461fb2f2194426bb7a9aa0d747e285ac28a153ce3165",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
             "deprecation is announced as soon as a replacement model is available. the replacement can be in general availability or public preview.",
@@ -14442,7 +14126,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.208Z",
+          "observed_at": "2026-12-12T06:47:30.726Z",
           "content_digest": "452b80e0e31e0b12e82305241290dc00886b8f6b51d0cebea29dd72cd9ecee97",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14453,7 +14137,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.211Z",
+          "observed_at": "2026-12-12T06:47:30.738Z",
           "content_digest": "735f6907321c6cf944942eb33364eb71b6743977c9e24a6c67aafb7c67f9c8c2",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14478,7 +14162,7 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-11T06:49:42.251Z",
+          "observed_at": "2026-12-12T06:47:30.729Z",
           "content_digest": "c388a45ddb1f16d041565ad6a5f151513e98ea618d5165998ce240cad156ad5f",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
