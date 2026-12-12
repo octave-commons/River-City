@@ -1,0 +1,121 @@
+{
+  "request-id": "research-7c7f2c2f913e782d7c8c4796a53005ba1cea59ca72e42858fa5dc59751939f22",
+  "status": "completed",
+  "evidence": [
+    {
+      "uri": "https://api.crossref.org/works?query.bibliographic=Bab+el-Mandeb+Strait+visible+vessel+passages+measurement+reliability+coverage+uncertainty&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink",
+      "raw-path": "query-0.json",
+      "sha256": "1e5f743c1feb5d5e1a7b5df7d6807076120ffaab76e8bc2f868c8fa08013fd2b",
+      "retrieved-at": "2026-12-12T05:56:18.842Z",
+      "evidence-level": "bibliographic-metadata",
+      "http-status": 200,
+      "query": "Bab el-Mandeb Strait visible vessel passages measurement reliability coverage uncertainty"
+    },
+    {
+      "uri": "https://api.crossref.org/works?query.bibliographic=Bab+el-Mandeb+Strait+visible+vessel+passages+alternative+indicators+usable+capacity+delivery+disruption&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink",
+      "raw-path": "query-1.json",
+      "sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0",
+      "retrieved-at": "2026-12-12T05:56:18.962Z",
+      "evidence-level": "bibliographic-metadata",
+      "http-status": 200,
+      "query": "Bab el-Mandeb Strait visible vessel passages alternative indicators usable capacity delivery disruption"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Bab-El-Mandeb Strait",
+      "abstract": null,
+      "indicators": [],
+      "inspected_text": "title-only",
+      "proposed_test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "uri": "https://doi.org/10.1007/978-3-319-16999-6_376-1",
+      "publication_type": "book-chapter",
+      "peer_review": "not-verified",
+      "evidence_level": "bibliographic-metadata",
+      "status": "candidate",
+      "production_change": false,
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "title": "Figure 41. Daily vessel transits through the Strait of Hormuz and Bab el-Mandeb, 2026",
+      "abstract": null,
+      "indicators": [],
+      "inspected_text": "title-only",
+      "proposed_test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "uri": "https://doi.org/10.4060/ce2636en-fig41",
+      "publication_type": "dataset",
+      "peer_review": "not-verified",
+      "evidence_level": "bibliographic-metadata",
+      "status": "candidate",
+      "production_change": false,
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "title": "Bab-El-Mandeb Strait",
+      "abstract": null,
+      "indicators": [],
+      "inspected_text": "title-only",
+      "proposed_test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "uri": "https://doi.org/10.1007/978-3-319-19650-3_376",
+      "publication_type": "book-chapter",
+      "peer_review": "not-verified",
+      "evidence_level": "bibliographic-metadata",
+      "status": "candidate",
+      "production_change": false,
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "title": "Bab-El-Mandeb Strait",
+      "abstract": null,
+      "indicators": [],
+      "inspected_text": "title-only",
+      "proposed_test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "uri": "https://doi.org/10.1007/978-3-319-16999-6_376-2",
+      "publication_type": "book-chapter",
+      "peer_review": "not-verified",
+      "evidence_level": "bibliographic-metadata",
+      "status": "candidate",
+      "production_change": false,
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    }
+  ],
+  "errors": [],
+  "proposals": [],
+  "tests": [
+    {
+      "status": "proposed",
+      "test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "falsifies": "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+      "source-uri": "https://doi.org/10.1007/978-3-319-16999-6_376-1",
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "status": "proposed",
+      "test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "falsifies": "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+      "source-uri": "https://doi.org/10.4060/ce2636en-fig41",
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "status": "proposed",
+      "test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "falsifies": "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+      "source-uri": "https://doi.org/10.1007/978-3-319-19650-3_376",
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    },
+    {
+      "status": "proposed",
+      "test": "Compare this candidate measurement with date-, geography-, unit-, coverage- and revision-matched canonical observations; disagreement that vanishes after matching falsifies the source-divergence explanation.",
+      "falsifies": "Reject common-basis disagreement if source revisions or matched coverage remove it.",
+      "source-uri": "https://doi.org/10.1007/978-3-319-16999-6_376-2",
+      "source-sha256": "467815eee0401f59e7168c4dde760ed14e5a944e033016672b2870ae2a0326e0"
+    }
+  ],
+  "limitation": "Bounded literature search and available-abstract inspection. Full-text experimental claims and indicator adoption require review. Empty results do not establish absence.",
+  "runtime": {
+    "node": "v24.22.3"
+  },
+  "requests-attempted": 2,
+  "max-cost-usd": 0,
+  "production-change?": false
+}

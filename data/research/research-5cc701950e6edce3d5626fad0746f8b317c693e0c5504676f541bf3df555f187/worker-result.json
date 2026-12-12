@@ -1,0 +1,44 @@
+{
+  "request-id": "research-5cc701950e6edce3d5626fad0746f8b317c693e0c5504676f541bf3df555f187",
+  "status": "failed",
+  "evidence": [
+    {
+      "uri": "https://api.crossref.org/works?query.bibliographic=Strait+of+Hormuz+visible+vessel+passages+measurement+reliability+coverage+uncertainty&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink",
+      "raw-path": "query-0.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retrieved-at": "2026-12-12T05:56:19.069Z",
+      "evidence-level": "bibliographic-metadata",
+      "http-status": 429,
+      "query": "Strait of Hormuz visible vessel passages measurement reliability coverage uncertainty"
+    },
+    {
+      "uri": "https://api.crossref.org/works?query.bibliographic=Strait+of+Hormuz+visible+vessel+passages+alternative+indicators+usable+capacity+delivery+disruption&rows=4&select=DOI%2Ctitle%2Ctype%2Cpublished%2Cabstract%2Clink",
+      "raw-path": "query-1.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retrieved-at": "2026-12-12T05:56:19.072Z",
+      "evidence-level": "bibliographic-metadata",
+      "http-status": 429,
+      "query": "Strait of Hormuz visible vessel passages alternative indicators usable capacity delivery disruption"
+    }
+  ],
+  "candidates": [],
+  "errors": [
+    {
+      "query": "Strait of Hormuz visible vessel passages measurement reliability coverage uncertainty",
+      "error": "http-429"
+    },
+    {
+      "query": "Strait of Hormuz visible vessel passages alternative indicators usable capacity delivery disruption",
+      "error": "http-429"
+    }
+  ],
+  "proposals": [],
+  "tests": [],
+  "limitation": "Bounded literature search and available-abstract inspection. Full-text experimental claims and indicator adoption require review. Empty results do not establish absence.",
+  "runtime": {
+    "node": "v24.22.3"
+  },
+  "requests-attempted": 2,
+  "max-cost-usd": 0,
+  "production-change?": false
+}
