@@ -1,14 +1,14 @@
 # River City Daily: PortWatch
 
-![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-14-89ada2c9cd09b533.svg)
+![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-16-31b61cb589aa6d81.svg)
 
-**Establishes:** Canonical measurement coverage is too old, invalid, or insufficient for a current trend claim.
+**Establishes:** The source records 24 vessels/day at its latest observation; 14 finite observations inform this diagnostic window.
 
 **Does not establish:** an approved normal regime, true unobserved traffic, deliverability, or a causal explanation.
 
-**Question:** Does a newer independent observation confirm or contradict the last measured level?
+**Question:** Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?
 
-**Diagnostic flags:** displaced, regime-unknown, stale, unexplained. Source age: 8 days.
+**Diagnostic flags:** displaced, regime-unknown, unexplained. Source age: 3 days.
 
 Research attempts this report: 0; retained attempts: 16. Suppressed: [{:id "portwatch/chokepoint4", :reason :cooldown} {:id "portwatch/chokepoint6", :reason :cooldown}].
 
@@ -17,16 +17,16 @@ Retained research: [`portwatch/chokepoint6` failed](../../data/research/research
 
 Literature metadata supplies leads, not verified experimental findings. Null searches remain valid; failed searches remain failures. Proposed indicators/tests do not modify production definitions. Foresight/Clio event admission is explicitly pending.
 
-Generated: `2026-12-14T03:49:54.416604648Z`
+Generated: `2026-12-16T06:00:06.538763199Z`
 
-Source coverage through: `2026-12-06`
+Source coverage through: `2026-12-13`
 
 ## Status
 
 | Chokepoint | Date | Visible vessels | Prior-year median | Deviation | Baseline n |
 |---|---:|---:|---:|---:|---:|
-| Bab el-Mandeb Strait | 2026-12-06 | 26 | 46.0 | -43.5% | 7 |
-| Strait of Hormuz | 2026-12-06 | 2 | 68.0 | -97.1% | 7 |
+| Bab el-Mandeb Strait | 2026-12-13 | 24 | 57.0 | -57.9% | 7 |
+| Strait of Hormuz | 2026-12-13 | 1 | 64.0 | -98.4% | 7 |
 
 ## Stable artifacts
 
