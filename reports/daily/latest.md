@@ -1,6 +1,6 @@
 # River City Daily: PortWatch
 
-![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-16-31b61cb589aa6d81.svg)
+![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2026-12-16-710e6cba5d24403d.svg)
 
 **Establishes:** The source records 24 vessels/day at its latest observation; 14 finite observations inform this diagnostic window.
 
@@ -17,7 +17,7 @@ Retained research: [`portwatch/chokepoint6` failed](../../data/research/research
 
 Literature metadata supplies leads, not verified experimental findings. Null searches remain valid; failed searches remain failures. Proposed indicators/tests do not modify production definitions. Foresight/Clio event admission is explicitly pending.
 
-Generated: `2026-12-16T06:00:06.538763199Z`
+Generated: `2026-12-16T21:10:55.787800964Z`
 
 Source coverage through: `2026-12-13`
 

@@ -24,10 +24,10 @@
       "path" : "reports/daily/latest.md"
     }, {
       "id" : "report/daily-dated",
-      "path" : "reports/daily/2026-12-16-31b61cb589aa6d81.md"
+      "path" : "reports/daily/2026-12-16-710e6cba5d24403d.md"
     } ]
   },
-  "generated-at" : "2026-12-16T06:00:06.538763199Z",
+  "generated-at" : "2026-12-16T21:10:55.787800964Z",
   "latest-successful-projection" : {
     "portwatch" : {
       "edn" : "projections/portwatch/latest.edn",
@@ -57,11 +57,11 @@
       "event-admission" : "pending",
       "event-host" : "foresight",
       "input-refs" : [ {
-        "digest" : "cb38f000d1b109f77187d2730fd857473f69d52cd508e9c649537526bcac42f0",
+        "digest" : "131468b3a1f3f75539f01cc87c6554b0ad1a5c045214b5527247d957f562ff68",
         "lineage/mode" : "direct-source-snapshot",
         "path" : "projections/portwatch/latest.edn",
         "source/id" : "source/imf-portwatch",
-        "source/retrieved-at" : "2026-12-16T05:59:41.888963665Z"
+        "source/retrieved-at" : "2026-12-16T21:10:14.730454929Z"
       } ],
       "ledger-backed?" : false,
       "mode" : "source-evidence-bundles"

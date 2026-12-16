@@ -11,7 +11,7 @@
       "request-id" : "research-7f57081b9b8359c8d93246793d581dec04060622f9fb87eea2df19db950f5b33"
     } ]
   },
-  "as-of" : "2026-12-16T06:00:06.784483326Z",
+  "as-of" : "2026-12-16T21:10:56.082711815Z",
   "assessments" : [ {
     "chart-kind" : "series",
     "comparison" : {
@@ -237,7 +237,7 @@
     "spread-relative" : 3.733333333333333,
     "unit" : "vessels/day"
   } ],
-  "chart-path" : "charts/research/2026-12-16-31b61cb589aa6d81.svg",
+  "chart-path" : "charts/research/2026-12-16-710e6cba5d24403d.svg",
   "history" : [ {
     "day" : 20778,
     "id" : "portwatch/chokepoint6",
@@ -452,11 +452,11 @@
     "event-admission" : "pending",
     "event-host" : "foresight",
     "input-refs" : [ {
-      "digest" : "cb38f000d1b109f77187d2730fd857473f69d52cd508e9c649537526bcac42f0",
+      "digest" : "131468b3a1f3f75539f01cc87c6554b0ad1a5c045214b5527247d957f562ff68",
       "lineage/mode" : "direct-source-snapshot",
       "path" : "projections/portwatch/latest.edn",
       "source/id" : "source/imf-portwatch",
-      "source/retrieved-at" : "2026-12-16T05:59:41.888963665Z"
+      "source/retrieved-at" : "2026-12-16T21:10:14.730454929Z"
     } ],
     "ledger-backed?" : false,
     "mode" : "source-evidence-bundles"
