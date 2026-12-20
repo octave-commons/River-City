@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-19T17:56:51.166Z",
+  "observed_at": "2026-12-20T17:57:53.772Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -5487,7 +5487,7 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.141Z",
+          "observed_at": "2026-12-20T17:57:52.371Z",
           "content_digest": "cbe343eb2ee8f8e87a7d89b4b665f3198a16783a4aeb09697a08a4569f614e57",
           "facts_digest": "984b515699042c11319c91760fb54d89ff4b95a295c78f130ac83ed926f92a25",
           "facts": [
@@ -5504,7 +5504,7 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.253Z",
+          "observed_at": "2026-12-20T17:57:52.352Z",
           "content_digest": "ac6053059bb6efcc2d807e30bb7c107d07e577af03aa98a879f2f111ef7d89d1",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
@@ -5516,7 +5516,7 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.264Z",
+          "observed_at": "2026-12-20T17:57:52.399Z",
           "content_digest": "fbbb6b12e7c5f5c0f8fec9f248dea3aae09ad370081538f8309fab7b78c5ca56",
           "facts_digest": "d319889dc74ff3b3bfa14a5a41ca0a17f11e1678cdb335e7d4155140b0d635da",
           "facts": [
@@ -6949,7 +6949,7 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.379Z",
+          "observed_at": "2026-12-20T17:57:52.579Z",
           "content_digest": "cb30cb6ca4303070976c09027855342938bde880c4c0f30ef11aec5bc1a3f5f2",
           "facts_digest": "82a431a6271070745b35be5e09af2ca228ec836e991e0dcf5513ea39ce0fff94",
           "facts": [
@@ -6977,7 +6977,7 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.730Z",
+          "observed_at": "2026-12-20T17:57:53.052Z",
           "content_digest": "40af81303e15d94806561e2cc41ec4d992613783a2c56c20d1ef91358aa51f49",
           "facts_digest": "a542a694aa21d4de26e48ffebd2ba4fd81e5245658bf7833282deebd2fb7ab50",
           "facts": [
@@ -6999,7 +6999,7 @@
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.411Z",
+          "observed_at": "2026-12-20T17:57:52.771Z",
           "content_digest": "c90f5bf369ef652ba54873b03cd0e9b0dc25b6f47dfcafc8de8fbfae05701f1d",
           "facts_digest": "276afa2b7305168e14b9ef9d984963abc1fb0f7d089352005d412dcb0b120f0c",
           "facts": [
@@ -7930,7 +7930,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.975Z",
+          "observed_at": "2026-12-20T17:57:53.628Z",
           "content_digest": "6131f0c89b1f9fe129bd3ec6a53fcb2d580a68cdb65e60fc73074a46df59fd60",
           "facts_digest": "f278c1e63f791af9658632394c7d8bf1d79fee27dcb6e7f355266db9bfa93bef",
           "facts": [
@@ -7942,7 +7942,7 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.978Z",
+          "observed_at": "2026-12-20T17:57:53.413Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -7972,7 +7972,7 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.984Z",
+          "observed_at": "2026-12-20T17:57:53.408Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -7987,7 +7987,7 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.150Z",
+          "observed_at": "2026-12-20T17:57:53.426Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8017,7 +8017,7 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.004Z",
+          "observed_at": "2026-12-20T17:57:53.392Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8032,7 +8032,7 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.166Z",
+          "observed_at": "2026-12-20T17:57:53.416Z",
           "content_digest": "6ecd4f62de4b555f730508415ccca2a5779f9ecb3c4656063c31acfd5c9b9e3e",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
@@ -8043,7 +8043,7 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.997Z",
+          "observed_at": "2026-12-20T17:57:53.420Z",
           "content_digest": "f5ae7ecde3b6d3f0bd3d951b332d5480be153c9d8affb3687658889ae40b5abe",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
@@ -8056,7 +8056,7 @@
           "id": "kimi-discovered-a1c2dd14d3",
           "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.976Z",
+          "observed_at": "2026-12-20T17:57:53.398Z",
           "content_digest": "423d36400358a07c86f91aa03e1fdc01869e0f7d8eeef87ac41666680724156c",
           "facts_digest": "51c1bfbd723b0c41fd2c9873c367720315de71715b5312bf762daf622e41a7b3",
           "facts": [
@@ -8067,7 +8067,7 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.982Z",
+          "observed_at": "2026-12-20T17:57:53.396Z",
           "content_digest": "f5ef9c71401a8f43d15865273efcbb407b885eeaed8a052dcb1b6a568eadd586",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
@@ -8078,7 +8078,7 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.978Z",
+          "observed_at": "2026-12-20T17:57:53.394Z",
           "content_digest": "9baa248e5a26a94d674be60838072a610b9e1c6116b21a827430c190fcc97b6b",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
@@ -8353,7 +8353,7 @@
           "created": 1775578025,
           "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
           "context_length": 204800,
-          "max_output_tokens": 65535,
+          "max_output_tokens": 128000,
           "input_modalities": [
             "text"
           ],
@@ -8380,10 +8380,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.94,
-            "cached_input": 0.17014,
+            "input": 0.966,
+            "cached_input": 0.1794,
             "cache_write": null,
-            "output": 2.95
+            "output": 3.036
           },
           "hugging_face_id": "zai-org/GLM-5.1",
           "expiration_date": null,
@@ -8425,10 +8425,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.94,
-            "cached_input": 0.17014,
+            "input": 1.25,
+            "cached_input": 0.2,
             "cache_write": null,
-            "output": 2.95
+            "output": 4
           },
           "hugging_face_id": "zai-org/GLM-5.1",
           "expiration_date": null,
@@ -10132,12 +10132,13 @@
           "provider": "glm",
           "id": "zai-org/SCAIL-2",
           "created_at": "2026-06-09T07:18:27.000Z",
-          "last_modified": "2026-07-15T12:11:45.000Z",
+          "last_modified": "2026-12-20T06:21:11.000Z",
           "pipeline_tag": "image-to-video",
           "library_name": "scail-2",
           "tags": [
             "arxiv:2606.10804",
             "character-animation",
+            "dataset:wenhaoyan77/SCAIL2-MotionPair-60K-OSS",
             "diffusion",
             "image-to-video",
             "license:mit",
@@ -10355,8 +10356,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.361Z",
-          "content_digest": "d5fc2ba6f5d670cc89d884ce8a9a7d57ddf56dc4a8f194052c6af7d1a848ca04",
+          "observed_at": "2026-12-20T17:57:52.628Z",
+          "content_digest": "dc3e45e3eef627f69b4df0735aca6f659a55ffb87911edd653be7ce7822eb9d2",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10367,8 +10368,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.348Z",
-          "content_digest": "c276b543d98e97df749176c0574ceb51d5eee8a9f8f22039ecec5eb4df96bb1a",
+          "observed_at": "2026-12-20T17:57:52.647Z",
+          "content_digest": "9eac0e7cea33df494ae9b60499881471855c628f0ad1311cb1c084623362ca80",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -13308,7 +13309,7 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.417Z",
+          "observed_at": "2026-12-20T17:57:52.715Z",
           "content_digest": "bd0b38020c12d6826e4bcca71e04f0b70a9ca8759f23351dc9bf61221e1d28a0",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
@@ -13319,7 +13320,7 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.440Z",
+          "observed_at": "2026-12-20T17:57:52.723Z",
           "content_digest": "d0cab92ad9b7cc8bb861dcfcd18cf957756e9fe0c61086a1028196de10186c9c",
           "facts_digest": "5a0005316ea111a7d803cb38a4e7fe7d678d0b963dabcf6e2396212718a563b6",
           "facts": [
@@ -13332,7 +13333,7 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:50.565Z",
+          "observed_at": "2026-12-20T17:57:52.732Z",
           "content_digest": "65c9412c3ea8fe24c7af699f024fc2923b1b31209f56103515ae2380ff190776",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
@@ -14248,7 +14249,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.138Z",
+          "observed_at": "2026-12-20T17:57:53.759Z",
           "content_digest": "452b80e0e31e0b12e82305241290dc00886b8f6b51d0cebea29dd72cd9ecee97",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14259,7 +14260,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.084Z",
+          "observed_at": "2026-12-20T17:57:53.772Z",
           "content_digest": "735f6907321c6cf944942eb33364eb71b6743977c9e24a6c67aafb7c67f9c8c2",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14284,7 +14285,7 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-19T17:56:51.048Z",
+          "observed_at": "2026-12-20T17:57:53.765Z",
           "content_digest": "c388a45ddb1f16d041565ad6a5f151513e98ea618d5165998ce240cad156ad5f",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
