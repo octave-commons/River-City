@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-20T17:57:53.772Z",
+  "observed_at": "2026-12-21T21:51:59.736Z",
   "openrouter": {
     "url": "https://openrouter.ai/api/v1/models",
     "ok": true,
@@ -3193,6 +3193,40 @@
         },
         {
           "provider": "openai",
+          "id": "openai/gpt-6.2-cyber",
+          "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+          "name": "OpenAI: GPT-6.2 Cyber",
+          "created": 1797888342,
+          "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+          "context_length": 1050000,
+          "max_output_tokens": 128000,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "structured_outputs"
+          ],
+          "pricing": {
+            "input": 40,
+            "cached_input": 2,
+            "cache_write": 50,
+            "output": 200
+          },
+          "hugging_face_id": null,
+          "expiration_date": null,
+          "benchmark_score": null,
+          "variant": false
+        },
+        {
+          "provider": "openai",
           "id": "openai/gpt-6.2-sol",
           "canonical_slug": "openai/gpt-6.2-sol-20261117",
           "name": "OpenAI: GPT-6.2 Sol",
@@ -5487,8 +5521,8 @@
           "id": "openai-pricing",
           "url": "https://developers.openai.com/api/docs/pricing",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.371Z",
-          "content_digest": "cbe343eb2ee8f8e87a7d89b4b665f3198a16783a4aeb09697a08a4569f614e57",
+          "observed_at": "2026-12-21T21:51:58.735Z",
+          "content_digest": "0c7a8394ffb5943cd8ccc2d81e486209832438f5f5a8ea6a53a4deab52e8cd17",
           "facts_digest": "984b515699042c11319c91760fb54d89ff4b95a295c78f130ac83ed926f92a25",
           "facts": [
             "for gpt‑6.3 astra, gpt‑6.2 astra, gpt‑6.2 sol, gpt‑6.1 terra, and gpt‑6 luna, model token rates for eligible background requests are 30% below standard for the 2‑hour completion window and 40% below standard for the 8‑hour completion window.",
@@ -5504,8 +5538,8 @@
           "id": "openai-models",
           "url": "https://developers.openai.com/api/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.352Z",
-          "content_digest": "ac6053059bb6efcc2d807e30bb7c107d07e577af03aa98a879f2f111ef7d89d1",
+          "observed_at": "2026-12-21T21:51:58.840Z",
+          "content_digest": "355e9c5db400eedc5c3f49deb696ca86c86581b75adee408fa78544879701287",
           "facts_digest": "3cafd395432329dd2d1499d9af363785d2878f6858dc7bdf0955cc42fbd96d79",
           "facts": [
             "browse [all models](/api/docs/models/all.md), including deprecated models.",
@@ -5516,10 +5550,11 @@
           "id": "openai-deprecations",
           "url": "https://developers.openai.com/api/docs/deprecations",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.399Z",
-          "content_digest": "fbbb6b12e7c5f5c0f8fec9f248dea3aae09ad370081538f8309fab7b78c5ca56",
-          "facts_digest": "d319889dc74ff3b3bfa14a5a41ca0a17f11e1678cdb335e7d4155140b0d635da",
+          "observed_at": "2026-12-21T21:51:58.852Z",
+          "content_digest": "a7559f0a23c5a4d4a01221c91984d067603fc459cd01931e970452cf61c7ef4f",
+          "facts_digest": "a92c0721d4c7f080143955880ddb90f4345d151e0e5076920ea5116f0d8dac2c",
           "facts": [
+            "a model_not_found error alone doesn’t confirm retirement. check model availability . if the api confirms that the model has retired, stop retrying that id.",
             "active. you can use the model through the api. openai hasn’t announced its retirement.",
             "check the documentation regularly for model deprecation updates.",
             "deprecated. openai has announced the model’s retirement. you can still use it until its shutdown date.",
@@ -6655,6 +6690,46 @@
         },
         {
           "provider": "anthropic",
+          "id": "anthropic/claude-opus-5.6",
+          "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+          "name": "Anthropic: Claude Opus 5.6",
+          "created": 1797877359,
+          "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+          "context_length": 1000000,
+          "max_output_tokens": 128000,
+          "input_modalities": [
+            "file",
+            "image",
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "pricing": {
+            "input": 4,
+            "cached_input": 0.2,
+            "cache_write": 5,
+            "output": 20
+          },
+          "hugging_face_id": null,
+          "expiration_date": null,
+          "benchmark_score": null,
+          "variant": false
+        },
+        {
+          "provider": "anthropic",
           "id": "anthropic/claude-sonnet-4.5",
           "canonical_slug": "anthropic/claude-4.5-sonnet-20250929",
           "name": "Anthropic: Claude Sonnet 4.5",
@@ -6941,6 +7016,46 @@
           "expiration_date": null,
           "benchmark_score": 52,
           "variant": true
+        },
+        {
+          "provider": "anthropic",
+          "id": "anthropic/claude-sonnet-5.6",
+          "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+          "name": "Anthropic: Claude Sonnet 5.6",
+          "created": 1797877358,
+          "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+          "context_length": 1000000,
+          "max_output_tokens": 128000,
+          "input_modalities": [
+            "file",
+            "image",
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "pricing": {
+            "input": 2,
+            "cached_input": 0.1,
+            "cache_write": 2.5,
+            "output": 10
+          },
+          "hugging_face_id": null,
+          "expiration_date": null,
+          "benchmark_score": null,
+          "variant": false
         }
       ],
       "open_weight_models": [],
@@ -6949,8 +7064,8 @@
           "id": "anthropic-pricing",
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.579Z",
-          "content_digest": "cb30cb6ca4303070976c09027855342938bde880c4c0f30ef11aec5bc1a3f5f2",
+          "observed_at": "2026-12-21T21:51:58.985Z",
+          "content_digest": "f624b97ea3f44ca0a7a3600e6e96680bd0e0ca0818f65eacfc2925e67a22df3c",
           "facts_digest": "82a431a6271070745b35be5e09af2ca228ec836e991e0dcf5513ea39ce0fff94",
           "facts": [
             "$0.01 usd per ccu (fixed; discounts apply at token-to-ccu conversion, not to the ccu price)",
@@ -6977,9 +7092,9 @@
           "id": "anthropic-models",
           "url": "https://platform.claude.com/docs/en/models/overview",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.052Z",
-          "content_digest": "40af81303e15d94806561e2cc41ec4d992613783a2c56c20d1ef91358aa51f49",
-          "facts_digest": "a542a694aa21d4de26e48ffebd2ba4fd81e5245658bf7833282deebd2fb7ab50",
+          "observed_at": "2026-12-21T21:51:59.324Z",
+          "content_digest": "765e886f0f5ebda63741fe46a8f744470c614d4071b1db0a4a545ce3dd972ff1",
+          "facts_digest": "c5278d1e69001a8240b00c5eb755d4632ad6b3ad07346e0013e1117190cfcd21",
           "facts": [
             "active : the model is available for use, open to new adopters, and not scheduled for retirement.",
             "choosing a model upgrade between model versions model ids and versioning model deprecations system prompts",
@@ -6991,20 +7106,21 @@
             "older models might still be available, but where possible, you should default to the latest models . to move to a newer model, see the migration guides . for retirement dates, see model deprecations .",
             "retired : the model is no longer available for use; inference requests naming it fail. it remains in the catalogue as the historical record of its retirement.",
             "rfc 3339 datetime string representing the model&#x27;s currently scheduled retirement date. the schedule can be revised until retirement occurs; null while the model is active or while no retirement is scheduled. a past date on a deprecated model means retirement is overdue, not that it has occurred: lifecycle is the retirement signal.",
-            "rfc 3339 datetime string representing the time of the model&#x27;s most recent deprecation. populated for deprecated and retired models; null while the model is active .",
-            "when migrating from a previous model generation, you might notice larger improvements in overall performance. if you’re on claude opus 5 or earlier, see the claude opus 5.5 migration guide ."
+            "rfc 3339 datetime string representing the time of the model&#x27;s most recent deprecation. populated for deprecated and retired models; null while the model is active ."
           ]
         },
         {
           "id": "anthropic-release-notes",
           "url": "https://platform.claude.com/docs/en/release-notes/overview",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.771Z",
-          "content_digest": "c90f5bf369ef652ba54873b03cd0e9b0dc25b6f47dfcafc8de8fbfae05701f1d",
-          "facts_digest": "276afa2b7305168e14b9ef9d984963abc1fb0f7d089352005d412dcb0b120f0c",
+          "observed_at": "2026-12-21T21:51:59.026Z",
+          "content_digest": "2b171764e3b858eaee1d69610d764a39c4bc9d23fe0790da9e5eed56752b518e",
+          "facts_digest": "cef5dba0a01f716f0d13b498210fd33118943ba2aa963498707126de702eb58f",
           "facts": [
             "claude fable 5 and claude mythos 5 use the tokenizer introduced with claude opus 4.7. compared to models before claude opus 4.7, the same text produces roughly 30% more tokens. the exact increase depends on the content and workload shape. use the token counting api with model: \"claude-fable-5\" to measure your prompts under the new tokenizer. see token counts on claude fable and claude mythos models .",
             "claude opus 4.7 supports high-resolution image input , raising the maximum image resolution from 1,568 to 2,576 pixels on the long edge for improved performance on computer use, screenshot understanding, and document analysis. high-resolution support is automatic and requires no beta header; images might use up to approximately 3x more image tokens than on prior models.",
+            "code written for claude opus 5.5 can break on claude opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. on the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. before you switch, work through the claude opus 5.6 migration checklist .",
+            "code written for claude sonnet 5.5 can break on claude sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. on the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. before you switch, work through the claude sonnet 5.6 migration checklist .",
             "generate outputs up to 8,192 tokens in length from claude sonnet 3.5 with the new anthropic-beta: max-tokens-3-5-sonnet-2024-07-15 header.",
             "in claude managed agents, update each agent that sets speed: \"fast\" on claude opus 4.8 (see update semantics ). to stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. the update creates a new agent version. to use that version, make the same changes as in when a model is retired .",
             "long conversations and agent loops on the messages api can now send smaller requests and get a lower time to first token with message threads , in beta with the message-threads-2026-08-12 beta header. the api keeps the conversation on the server, so each later request sends only the new messages. a thread expires 5 minutes after its last request and is deleted no more than 1 hour after its last use. message threads are available on the claude api, claude platform on aws , claude models on google cloud (anthropic managed), and claude in microsoft foundry .",
@@ -7045,7 +7161,9 @@
             "we’ve launched claude opus 4.8 ( claude-opus-4-8 ⁠  ), our most capable model. claude opus 4.8 supports a 1m token context window by default on the claude api, amazon bedrock, google cloud, and microsoft foundry, 128k max output tokens, and the same set of tools and platform features as claude opus 4.7. see the migration guide for baseline settings, features, and migration guidance.",
             "we’ve launched claude opus 5 ( claude-opus-5 ), a step-change improvement over claude opus 4.8. claude opus 5 supports a 1m token context window (both the default and the maximum), 128k max output tokens, and thinking on by default, at $5 / $25 usd per mtok, the same pricing as claude opus 4.8. it’s available on the claude api, claude in amazon bedrock , claude platform on aws , claude models on google cloud (google managed) , and claude in microsoft foundry . see claude opus 5 and the models overview for complete specs.",
             "we’ve launched claude opus 5.5 ( claude-opus-5-5 ), a model for long-running agentic coding and knowledge work. it has a 1m token context window by default, 128k max output tokens, and always-on adaptive thinking , at $4 / $20 usd per mtok (claude opus 5 is $5 / $25 usd). claude opus 5.5 is available on the claude api, claude in amazon bedrock , claude platform on aws , claude models on google cloud (google managed) , and claude in microsoft foundry . see what’s new in claude opus 5.5 for capabilities, api changes, and migration guidance.",
+            "we’ve launched claude opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. it costs $4 usd per mtok of input and $20 usd per mtok of output. the model is available on the claude api, amazon bedrock ( bedrock-runtime ) , claude platform on aws , claude models on google cloud (anthropic managed) , claude models on google cloud (google managed) , and claude in microsoft foundry . to get started, see what’s new in claude opus 5.6 and prompting claude opus 5.6 .",
             "we’ve launched claude sonnet 4.6 , our latest balanced model combining speed and intelligence for everyday tasks. sonnet 4.6 delivers improved agentic search performance while consuming fewer tokens. sonnet 4.6 supports extended thinking and a 1m token context window , which is in beta. see models overview for details.",
+            "we’ve launched claude sonnet 5.6 ( claude-sonnet-5-6 ), built for well-scoped coding, agent, and enterprise workloads. it costs $2 usd per mtok of input and $10 usd per mtok of output. the model is available on the claude api, amazon bedrock ( bedrock-runtime ) , claude platform on aws , claude models on google cloud (anthropic managed) , claude models on google cloud (google managed) , and claude in microsoft foundry . to get started, see what’s new in claude sonnet 5.6 and prompting claude sonnet 5.6 .",
             "we’ve launched fast mode for claude fable 5.2 in messages api requests on the claude api. fast mode delivers up to 2.5x higher output tokens per second, at $16 usd per mtok of input and $80 usd per mtok of output. set speed: \"fast\" on your request, with no beta header.",
             "we’ve launched fast mode in research preview for claude opus 4.6, providing significantly faster output token generation through the speed parameter. fast mode is up to 2.5x as fast at premium pricing. access at launch is through a waitlist.",
             "we’ve lowered the price of prompt cache reads on claude sonnet 5.5 from $0.20 usd to $0.10 usd per million tokens: 0.05x the base input price instead of 0.1x. cache writes and all other prices are unchanged. see prompt caching pricing .",
@@ -7100,13 +7218,13 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.5,
-            "cached_input": 0.15,
+            "input": 0.6,
+            "cached_input": 0.1,
             "cache_write": null,
-            "output": 2.5
+            "output": 3
           },
           "hugging_face_id": "moonshotai/Kimi-K2.5",
-          "expiration_date": null,
+          "expiration_date": "2027-01-26",
           "benchmark_score": null,
           "variant": false
         },
@@ -7363,7 +7481,7 @@
           "created": 1792778188,
           "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
           "context_length": 1048576,
-          "max_output_tokens": 693000,
+          "max_output_tokens": 943718,
           "input_modalities": [
             "image",
             "text",
@@ -7397,10 +7515,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.207,
-            "cached_input": 0.155,
+            "input": 0.2298,
+            "cached_input": 0.17205,
             "cache_write": null,
-            "output": 8.1
+            "output": 8.991
           },
           "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
           "expiration_date": null,
@@ -7450,6 +7568,46 @@
             "cached_input": 0.1,
             "cache_write": null,
             "output": 5.583
+          },
+          "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+          "expiration_date": null,
+          "benchmark_score": 43,
+          "variant": true
+        },
+        {
+          "provider": "kimi",
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+          "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+          "created": 1792778188,
+          "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+          "context_length": 1048576,
+          "max_output_tokens": 943718,
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "top_logprobs"
+          ],
+          "pricing": {
+            "input": 4,
+            "cached_input": 0.4,
+            "cache_write": null,
+            "output": 20
           },
           "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
           "expiration_date": null,
@@ -7930,7 +8088,7 @@
           "id": "kimi-index",
           "url": "https://platform.kimi.ai/docs/llms.txt",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.628Z",
+          "observed_at": "2026-12-21T21:51:59.334Z",
           "content_digest": "6131f0c89b1f9fe129bd3ec6a53fcb2d580a68cdb65e60fc73074a46df59fd60",
           "facts_digest": "f278c1e63f791af9658632394c7d8bf1d79fee27dcb6e7f355266db9bfa93bef",
           "facts": [
@@ -7942,7 +8100,7 @@
           "id": "kimi-models",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.413Z",
+          "observed_at": "2026-12-21T21:51:59.331Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -7972,7 +8130,7 @@
           "id": "kimi-changelog",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.408Z",
+          "observed_at": "2026-12-21T21:51:59.342Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -7987,7 +8145,7 @@
           "id": "kimi-discovered-794c052941",
           "url": "https://platform.kimi.ai/docs/models.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.426Z",
+          "observed_at": "2026-12-21T21:51:59.329Z",
           "content_digest": "930708282256f762094bd1a7da78c81e7a62674a18bf28339a14cbd481c930e5",
           "facts_digest": "a173b05c332bf7978ae13ae48acdd74ec4c8f0a7062302e48448021effbcb421",
           "facts": [
@@ -8017,7 +8175,7 @@
           "id": "kimi-discovered-f518e1fac4",
           "url": "https://platform.kimi.ai/docs/platform-changelog.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.392Z",
+          "observed_at": "2026-12-21T21:51:59.331Z",
           "content_digest": "19947049561a3c39c93a60ebd736d8d63f883be6baea59179a115d4f9021655a",
           "facts_digest": "bdb0bc4b079d1d2499b46f8646e9b52d76353648da15fdad40796f6e758da82e",
           "facts": [
@@ -8032,7 +8190,7 @@
           "id": "kimi-discovered-c72fb12843",
           "url": "https://platform.kimi.ai/docs/pricing/batch.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.416Z",
+          "observed_at": "2026-12-21T21:51:59.335Z",
           "content_digest": "6ecd4f62de4b555f730508415ccca2a5779f9ecb3c4656063c31acfd5c9b9e3e",
           "facts_digest": "112d1e98d96aab27295f34161c40e1d6ae63fbc86cfffd4ea990c87158bc0cb5",
           "facts": [
@@ -8043,7 +8201,7 @@
           "id": "kimi-discovered-bf4a7a3a58",
           "url": "https://platform.kimi.ai/docs/pricing/chat.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.420Z",
+          "observed_at": "2026-12-21T21:51:59.378Z",
           "content_digest": "f5ae7ecde3b6d3f0bd3d951b332d5480be153c9d8affb3687658889ae40b5abe",
           "facts_digest": "55f80e324fb9558f5847130ad6eb79ac5480c4bc99fc6ee245ec5d066028953f",
           "facts": [
@@ -8056,7 +8214,7 @@
           "id": "kimi-discovered-a1c2dd14d3",
           "url": "https://platform.kimi.ai/docs/pricing/hosted-agents.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.398Z",
+          "observed_at": "2026-12-21T21:51:59.732Z",
           "content_digest": "423d36400358a07c86f91aa03e1fdc01869e0f7d8eeef87ac41666680724156c",
           "facts_digest": "51c1bfbd723b0c41fd2c9873c367720315de71715b5312bf762daf622e41a7b3",
           "facts": [
@@ -8067,7 +8225,7 @@
           "id": "kimi-discovered-a186d1bc0e",
           "url": "https://platform.kimi.ai/docs/pricing/limits.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.396Z",
+          "observed_at": "2026-12-21T21:51:59.718Z",
           "content_digest": "f5ef9c71401a8f43d15865273efcbb407b885eeaed8a052dcb1b6a568eadd586",
           "facts_digest": "737bee2a800aac905175f87f37f827c1394f79d999fd101d0d7994b963f12811",
           "facts": [
@@ -8078,7 +8236,7 @@
           "id": "kimi-discovered-93b9440dfc",
           "url": "https://platform.kimi.ai/docs/pricing/websearch.md",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.394Z",
+          "observed_at": "2026-12-21T21:51:59.329Z",
           "content_digest": "9baa248e5a26a94d674be60838072a610b9e1c6116b21a827430c190fcc97b6b",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
@@ -8523,10 +8681,10 @@
             "top_p"
           ],
           "pricing": {
-            "input": 0.0697,
-            "cached_input": 0.0689,
+            "input": 0.0774,
+            "cached_input": 0.0765,
             "cache_write": null,
-            "output": 1.4
+            "output": 1.554
           },
           "hugging_face_id": "zai-org/GLM-5.3",
           "expiration_date": null,
@@ -8898,6 +9056,44 @@
             "cached_input": null,
             "cache_write": null,
             "output": 0
+          },
+          "hugging_face_id": "zai-org/GLM-5.3",
+          "expiration_date": null,
+          "benchmark_score": null,
+          "variant": true
+        },
+        {
+          "provider": "glm",
+          "id": "z-ai/glm-5.3:tee",
+          "canonical_slug": "z-ai/glm-5.3-20260816",
+          "name": "Z.ai: GLM 5.3 (TEE)",
+          "created": 1787086655,
+          "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+          "context_length": 1048576,
+          "max_output_tokens": 943718,
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "supported_parameters": [
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "top_logprobs"
+          ],
+          "pricing": {
+            "input": 1.8,
+            "cached_input": 0.45,
+            "cache_write": null,
+            "output": 5.75
           },
           "hugging_face_id": "zai-org/GLM-5.3",
           "expiration_date": null,
@@ -10356,8 +10552,8 @@
           "id": "zai-pricing",
           "url": "https://docs.z.ai/guides/overview/pricing",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.628Z",
-          "content_digest": "dc3e45e3eef627f69b4df0735aca6f659a55ffb87911edd653be7ce7822eb9d2",
+          "observed_at": "2026-12-21T21:51:58.929Z",
+          "content_digest": "71522fd4431eb8b1f2fbe59a97babccc4dbc9964e130195695a8227738ecbc14",
           "facts_digest": "511107a1a16821e0ae2d0e1b1df7ab585e81c0d58915596ec515ca8555c33113",
           "facts": [
             "prices per 1m tokens. model",
@@ -10368,8 +10564,8 @@
           "id": "zai-models",
           "url": "https://docs.z.ai/guides/overview/overview",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.647Z",
-          "content_digest": "9eac0e7cea33df494ae9b60499881471855c628f0ad1311cb1c084623362ca80",
+          "observed_at": "2026-12-21T21:51:58.942Z",
+          "content_digest": "68e214bf632d35183ad571868a111dbea17d7eded74678d6d1163b65f69fbd2a",
           "facts_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
           "facts": []
         }
@@ -12957,7 +13153,7 @@
           "provider": "mistral",
           "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
           "created_at": "2026-12-16T13:29:19.000Z",
-          "last_modified": "2026-12-18T17:04:27.000Z",
+          "last_modified": "2026-12-21T09:41:08.000Z",
           "pipeline_tag": "image-text-to-text",
           "library_name": null,
           "tags": [
@@ -13309,8 +13505,8 @@
           "id": "mistral-pricing",
           "url": "https://docs.mistral.ai/inference/pricing",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.715Z",
-          "content_digest": "bd0b38020c12d6826e4bcca71e04f0b70a9ca8759f23351dc9bf61221e1d28a0",
+          "observed_at": "2026-12-21T21:51:59.032Z",
+          "content_digest": "98cac3bc58b745a98f01fdb80acc799769bfbb880bc968742d1337c6a99361d4",
           "facts_digest": "7966b4f4ac7fc9c9438c4c338087a3cff2075cfed89b801c51d43a3f396df18a",
           "facts": [
             "regional inference (+10%)"
@@ -13320,8 +13516,8 @@
           "id": "mistral-models",
           "url": "https://docs.mistral.ai/models",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.723Z",
-          "content_digest": "d0cab92ad9b7cc8bb861dcfcd18cf957756e9fe0c61086a1028196de10186c9c",
+          "observed_at": "2026-12-21T21:51:59.039Z",
+          "content_digest": "5d40f1b6f02e74a97e589fad94084831ab9acf7a14da1614d8282a889ec61264",
           "facts_digest": "5a0005316ea111a7d803cb38a4e7fe7d678d0b963dabcf6e2396212718a563b6",
           "facts": [
             "deprecated & retired models",
@@ -13333,8 +13529,8 @@
           "id": "mistral-lifecycle",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:52.732Z",
-          "content_digest": "65c9412c3ea8fe24c7af699f024fc2923b1b31209f56103515ae2380ff190776",
+          "observed_at": "2026-12-21T21:51:59.104Z",
+          "content_digest": "33a613d7ae5f0155bfa25928712f061c8d97b6840bbc8ad2eb4a96324b0939d0",
           "facts_digest": "291f135891a14663a35bae5de7451825bfb4719fa5dc5f77e135c38fa2eea3c9",
           "facts": [
             "deprecation is announced as soon as a replacement model is available. the replacement can be in general availability or public preview.",
@@ -13371,7 +13567,6 @@
             "frequency_penalty",
             "include_reasoning",
             "logit_bias",
-            "logprobs",
             "max_tokens",
             "min_p",
             "presence_penalty",
@@ -13386,7 +13581,6 @@
             "tool_choice",
             "tools",
             "top_k",
-            "top_logprobs",
             "top_p"
           ],
           "pricing": {
@@ -14249,7 +14443,7 @@
           "id": "mimo-paygo",
           "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.759Z",
+          "observed_at": "2026-12-21T21:51:59.678Z",
           "content_digest": "452b80e0e31e0b12e82305241290dc00886b8f6b51d0cebea29dd72cd9ecee97",
           "facts_digest": "cb59712e2ca23487dfdecc785bc9866263cc95a25f3ab5370c49c782a7aa573b",
           "facts": [
@@ -14260,7 +14454,7 @@
           "id": "mimo-token-plan",
           "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.772Z",
+          "observed_at": "2026-12-21T21:51:59.687Z",
           "content_digest": "735f6907321c6cf944942eb33364eb71b6743977c9e24a6c67aafb7c67f9c8c2",
           "facts_digest": "59cc090e0e2cf6b4738e8f0f8022e28b90833c4b1c269cb70155f11722883921",
           "facts": [
@@ -14285,7 +14479,7 @@
           "id": "mimo-model-updates",
           "url": "https://mimo.mi.com/docs/en-US/updates/model",
           "ok": true,
-          "observed_at": "2026-12-20T17:57:53.765Z",
+          "observed_at": "2026-12-21T21:51:59.736Z",
           "content_digest": "c388a45ddb1f16d041565ad6a5f151513e98ea618d5165998ce240cad156ad5f",
           "facts_digest": "e26a9fbafb43d766be731bad6f6305c0f968694571ce9ccfadb968c56f73d78a",
           "facts": [
