@@ -4,240 +4,240 @@
     "suppressed" : [ {
       "id" : "portwatch/chokepoint4",
       "reason" : "cooldown",
-      "request-id" : "research-bed11f6036087652154bda2de71e68517732803ad5faad6e7a0282e1cb8a703f"
+      "request-id" : "research-0712f48638936e0b52a0effef72c2394ead329fc881f3a2fbcbdb3becb0a7452"
     }, {
       "id" : "portwatch/chokepoint6",
       "reason" : "cooldown",
-      "request-id" : "research-4ceb2a76b70ca7615fea6a56137e99349c918d7a6d75042fa375215be76db9e0"
+      "request-id" : "research-ecb637d6f7529afa120ca934af676ad5ad0b377fd8b0d82090bfb8ae991a907c"
     } ]
   },
-  "as-of" : "2026-12-20T17:23:35.775776065Z",
+  "as-of" : "2026-12-22T19:26:59.558077736Z",
   "assessments" : [ {
-    "chart-kind" : "freshness",
+    "chart-kind" : "series",
     "comparison" : {
       "approved?" : false,
-      "lower" : 41.5,
+      "lower" : 42.5,
       "n" : 7,
-      "upper" : 60.5,
-      "value" : 57.0
+      "upper" : 64.5,
+      "value" : 60.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint4",
-    "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
+    "flags" : [ "displaced", "regime-unknown", "unexplained" ],
     "id" : "portwatch/chokepoint4",
     "label" : "Bab el-Mandeb Strait visible vessel passages",
-    "latest" : 24,
+    "latest" : 34,
     "normal-regime-established?" : false,
     "observations" : [ {
-      "date" : "2026-11-30",
-      "day" : 20787,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10413",
-      "value" : 33
-    }, {
-      "date" : "2026-12-01",
-      "day" : 20788,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10417",
-      "value" : 31
-    }, {
-      "date" : "2026-12-02",
-      "day" : 20789,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10421",
-      "value" : 28
-    }, {
-      "date" : "2026-12-03",
-      "day" : 20790,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10425",
-      "value" : 29
-    }, {
-      "date" : "2026-12-04",
-      "day" : 20791,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10429",
-      "value" : 31
-    }, {
-      "date" : "2026-12-05",
-      "day" : 20792,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10433",
-      "value" : 32
-    }, {
-      "date" : "2026-12-06",
-      "day" : 20793,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10437",
-      "value" : 26
-    }, {
       "date" : "2026-12-07",
       "day" : 20794,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10441",
+      "source-ref" : "imf-portwatch/10498",
       "value" : 29
     }, {
       "date" : "2026-12-08",
       "day" : 20795,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10445",
+      "source-ref" : "imf-portwatch/10500",
       "value" : 25
     }, {
       "date" : "2026-12-09",
       "day" : 20796,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10449",
+      "source-ref" : "imf-portwatch/10504",
       "value" : 28
     }, {
       "date" : "2026-12-10",
       "day" : 20797,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10453",
+      "source-ref" : "imf-portwatch/10508",
       "value" : 25
     }, {
       "date" : "2026-12-11",
       "day" : 20798,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10457",
+      "source-ref" : "imf-portwatch/10512",
       "value" : 19
     }, {
       "date" : "2026-12-12",
       "day" : 20799,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10458",
+      "source-ref" : "imf-portwatch/10516",
       "value" : 34
     }, {
       "date" : "2026-12-13",
       "day" : 20800,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10459",
+      "source-ref" : "imf-portwatch/10520",
       "value" : 24
+    }, {
+      "date" : "2026-12-14",
+      "day" : 20801,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10524",
+      "value" : 22
+    }, {
+      "date" : "2026-12-15",
+      "day" : 20802,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10528",
+      "value" : 31
+    }, {
+      "date" : "2026-12-16",
+      "day" : 20803,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10532",
+      "value" : 35
+    }, {
+      "date" : "2026-12-17",
+      "day" : 20804,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10536",
+      "value" : 26
+    }, {
+      "date" : "2026-12-18",
+      "day" : 20805,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10540",
+      "value" : 24
+    }, {
+      "date" : "2026-12-19",
+      "day" : 20806,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10545",
+      "value" : 28
+    }, {
+      "date" : "2026-12-20",
+      "day" : 20807,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10546",
+      "value" : 34
     } ],
     "points" : 14,
-    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
-    "rank" : 0,
+    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
+    "rank" : 4,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-bed11f6036087652154bda2de71e68517732803ad5faad6e7a0282e1cb8a703f",
+    "request-id" : "research-0712f48638936e0b52a0effef72c2394ead329fc881f3a2fbcbdb3becb0a7452",
     "research?" : true,
-    "source-age-days" : 7,
-    "spread-relative" : 0.532994923857868,
+    "source-age-days" : 2,
+    "spread-relative" : 0.5833333333333333,
     "unit" : "vessels/day"
   }, {
-    "chart-kind" : "freshness",
+    "chart-kind" : "series",
     "comparison" : {
       "approved?" : false,
-      "lower" : 54.0,
+      "lower" : 61.5,
       "n" : 7,
       "upper" : 75.5,
       "value" : 64.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint6",
-    "flags" : [ "displaced", "noisy", "regime-unknown", "stale", "unexplained" ],
+    "flags" : [ "displaced", "noisy", "regime-unknown", "unexplained" ],
     "id" : "portwatch/chokepoint6",
     "label" : "Strait of Hormuz visible vessel passages",
-    "latest" : 1,
+    "latest" : 3,
     "normal-regime-established?" : false,
     "observations" : [ {
-      "date" : "2026-11-30",
-      "day" : 20787,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16211",
-      "value" : 7
-    }, {
-      "date" : "2026-12-01",
-      "day" : 20788,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16212",
-      "value" : 1
-    }, {
-      "date" : "2026-12-02",
-      "day" : 20789,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16213",
-      "value" : 1
-    }, {
-      "date" : "2026-12-03",
-      "day" : 20790,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16214",
-      "value" : 6
-    }, {
-      "date" : "2026-12-04",
-      "day" : 20791,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16215",
-      "value" : 0
-    }, {
-      "date" : "2026-12-05",
-      "day" : 20792,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16216",
-      "value" : 2
-    }, {
-      "date" : "2026-12-06",
-      "day" : 20793,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16217",
-      "value" : 2
-    }, {
       "date" : "2026-12-07",
       "day" : 20794,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16218",
+      "source-ref" : "imf-portwatch/16724",
       "value" : 8
     }, {
       "date" : "2026-12-08",
       "day" : 20795,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16219",
+      "source-ref" : "imf-portwatch/16725",
       "value" : 1
     }, {
       "date" : "2026-12-09",
       "day" : 20796,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16220",
+      "source-ref" : "imf-portwatch/16726",
       "value" : 12
     }, {
       "date" : "2026-12-10",
       "day" : 20797,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16221",
+      "source-ref" : "imf-portwatch/16727",
       "value" : 1
     }, {
       "date" : "2026-12-11",
       "day" : 20798,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16222",
+      "source-ref" : "imf-portwatch/16728",
       "value" : 1
     }, {
       "date" : "2026-12-12",
       "day" : 20799,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16223",
+      "source-ref" : "imf-portwatch/16729",
       "value" : 2
     }, {
       "date" : "2026-12-13",
       "day" : 20800,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/16224",
+      "source-ref" : "imf-portwatch/16730",
       "value" : 1
+    }, {
+      "date" : "2026-12-14",
+      "day" : 20801,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16731",
+      "value" : 5
+    }, {
+      "date" : "2026-12-15",
+      "day" : 20802,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16732",
+      "value" : 1
+    }, {
+      "date" : "2026-12-16",
+      "day" : 20803,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16733",
+      "value" : 2
+    }, {
+      "date" : "2026-12-17",
+      "day" : 20804,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16734",
+      "value" : 7
+    }, {
+      "date" : "2026-12-18",
+      "day" : 20805,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16735",
+      "value" : 2
+    }, {
+      "date" : "2026-12-19",
+      "day" : 20806,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16736",
+      "value" : 6
+    }, {
+      "date" : "2026-12-20",
+      "day" : 20807,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/16737",
+      "value" : 3
     } ],
     "points" : 14,
-    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
-    "rank" : 0,
+    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
+    "rank" : 1,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-4ceb2a76b70ca7615fea6a56137e99349c918d7a6d75042fa375215be76db9e0",
+    "request-id" : "research-ecb637d6f7529afa120ca934af676ad5ad0b377fd8b0d82090bfb8ae991a907c",
     "research?" : true,
-    "source-age-days" : 7,
-    "spread-relative" : 3.733333333333333,
+    "source-age-days" : 2,
+    "spread-relative" : 2.961538461538462,
     "unit" : "vessels/day"
   } ],
-  "chart-path" : "charts/research/2026-12-20-d12b19c047b7570b.svg",
+  "chart-path" : "charts/research/2026-12-22-bf365f7225a0314e.svg",
   "history" : [ {
     "day" : 20778,
     "id" : "portwatch/chokepoint6",
@@ -348,127 +348,127 @@
     "status" : "failed"
   } ],
   "lead" : {
-    "chart-kind" : "freshness",
+    "chart-kind" : "series",
     "comparison" : {
       "approved?" : false,
-      "lower" : 41.5,
+      "lower" : 42.5,
       "n" : 7,
-      "upper" : 60.5,
-      "value" : 57.0
+      "upper" : 64.5,
+      "value" : 60.0
     },
     "comparison-key" : "portwatch-visible-vessels/chokepoint4",
-    "flags" : [ "displaced", "regime-unknown", "stale", "unexplained" ],
+    "flags" : [ "displaced", "regime-unknown", "unexplained" ],
     "id" : "portwatch/chokepoint4",
     "label" : "Bab el-Mandeb Strait visible vessel passages",
-    "latest" : 24,
+    "latest" : 34,
     "normal-regime-established?" : false,
     "observations" : [ {
-      "date" : "2026-11-30",
-      "day" : 20787,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10413",
-      "value" : 33
-    }, {
-      "date" : "2026-12-01",
-      "day" : 20788,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10417",
-      "value" : 31
-    }, {
-      "date" : "2026-12-02",
-      "day" : 20789,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10421",
-      "value" : 28
-    }, {
-      "date" : "2026-12-03",
-      "day" : 20790,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10425",
-      "value" : 29
-    }, {
-      "date" : "2026-12-04",
-      "day" : 20791,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10429",
-      "value" : 31
-    }, {
-      "date" : "2026-12-05",
-      "day" : 20792,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10433",
-      "value" : 32
-    }, {
-      "date" : "2026-12-06",
-      "day" : 20793,
-      "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10437",
-      "value" : 26
-    }, {
       "date" : "2026-12-07",
       "day" : 20794,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10441",
+      "source-ref" : "imf-portwatch/10498",
       "value" : 29
     }, {
       "date" : "2026-12-08",
       "day" : 20795,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10445",
+      "source-ref" : "imf-portwatch/10500",
       "value" : 25
     }, {
       "date" : "2026-12-09",
       "day" : 20796,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10449",
+      "source-ref" : "imf-portwatch/10504",
       "value" : 28
     }, {
       "date" : "2026-12-10",
       "day" : 20797,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10453",
+      "source-ref" : "imf-portwatch/10508",
       "value" : 25
     }, {
       "date" : "2026-12-11",
       "day" : 20798,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10457",
+      "source-ref" : "imf-portwatch/10512",
       "value" : 19
     }, {
       "date" : "2026-12-12",
       "day" : 20799,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10458",
+      "source-ref" : "imf-portwatch/10516",
       "value" : 34
     }, {
       "date" : "2026-12-13",
       "day" : 20800,
       "event-ids" : [ ],
-      "source-ref" : "imf-portwatch/10459",
+      "source-ref" : "imf-portwatch/10520",
       "value" : 24
+    }, {
+      "date" : "2026-12-14",
+      "day" : 20801,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10524",
+      "value" : 22
+    }, {
+      "date" : "2026-12-15",
+      "day" : 20802,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10528",
+      "value" : 31
+    }, {
+      "date" : "2026-12-16",
+      "day" : 20803,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10532",
+      "value" : 35
+    }, {
+      "date" : "2026-12-17",
+      "day" : 20804,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10536",
+      "value" : 26
+    }, {
+      "date" : "2026-12-18",
+      "day" : 20805,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10540",
+      "value" : 24
+    }, {
+      "date" : "2026-12-19",
+      "day" : 20806,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10545",
+      "value" : 28
+    }, {
+      "date" : "2026-12-20",
+      "day" : 20807,
+      "event-ids" : [ ],
+      "source-ref" : "imf-portwatch/10546",
+      "value" : 34
     } ],
     "points" : 14,
-    "question" : "Does a newer independent observation confirm or contradict the last measured level?",
-    "rank" : 0,
+    "question" : "Does the displacement from descriptive history persist in fresh independent observations with matched coverage and revision state?",
+    "rank" : 4,
     "regime" : {
       "note" : "All-prior-year descriptive history; approved normal-regime exclusions remain issue #3.",
       "status" : "unknown"
     },
-    "request-id" : "research-bed11f6036087652154bda2de71e68517732803ad5faad6e7a0282e1cb8a703f",
+    "request-id" : "research-0712f48638936e0b52a0effef72c2394ead329fc881f3a2fbcbdb3becb0a7452",
     "research?" : true,
-    "source-age-days" : 7,
-    "spread-relative" : 0.532994923857868,
+    "source-age-days" : 2,
+    "spread-relative" : 0.5833333333333333,
     "unit" : "vessels/day"
   },
   "lineage" : {
     "event-admission" : "pending",
     "event-host" : "foresight",
     "input-refs" : [ {
-      "digest" : "e2c35c97202d1649c40911bba11690ce151c5812c763d9704df10e7b07e48c5f",
+      "digest" : "1756dcd2128661cb5609a5b3806bd648d09bac0185402f17109f8cf93e75981f",
       "lineage/mode" : "direct-source-snapshot",
       "path" : "projections/portwatch/latest.edn",
       "source/id" : "source/imf-portwatch",
-      "source/retrieved-at" : "2026-12-20T17:23:01.939392002Z"
+      "source/retrieved-at" : "2026-12-22T19:25:05.243145756Z"
     } ],
     "ledger-backed?" : false,
     "mode" : "source-evidence-bundles"
