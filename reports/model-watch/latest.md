@@ -1,8 +1,8 @@
 # River City model-economics watch
 
-Observed: 2026-12-23T19:43:33.270Z
+Observed: 2026-12-24T19:41:29.839Z
 
-12 material change(s) crossed the alert gate.
+7 material change(s) crossed the alert gate.
 
 ## Coverage
 
