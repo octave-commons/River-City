@@ -1,8 +1,8 @@
 # River City model-economics watch
 
-Observed: 2026-12-29T20:58:44.219Z
+Observed: 2026-12-30T20:27:59.266Z
 
-No material pricing, packaging, lifecycle, capability-frontier, or open-weight change crossed the alert gate.
+7 material change(s) crossed the alert gate.
 
 ## Coverage
 
