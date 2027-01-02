@@ -1,6 +1,6 @@
 # River City Daily: PortWatch
 
-![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2027-01-01-2c0f994088ee4a14.svg)
+![Bab el-Mandeb Strait visible vessel passages](../../charts/research/2027-01-02-25fbeb9d993f7cff.svg)
 
 **Establishes:** Canonical measurement coverage is too old, invalid, or insufficient for a current trend claim.
 
@@ -8,16 +8,18 @@
 
 **Question:** Does a newer independent observation confirm or contradict the last measured level?
 
-**Diagnostic flags:** displaced, regime-unknown, stale, unexplained. Source age: 5 days.
+**Diagnostic flags:** displaced, regime-unknown, stale, unexplained. Source age: 6 days.
 
-Research attempts this report: 0; retained attempts: 20. Suppressed: [{:id "portwatch/chokepoint4", :reason :cooldown} {:id "portwatch/chokepoint6", :reason :cooldown}].
+Research attempts this report: 2; retained attempts: 22. Suppressed: [].
 
+- `portwatch/chokepoint4`: **completed**. 2 retained search responses; 4 candidate references. [Dossier](../../data/research/research-7d4b270baaa036221bd6accae2e97582dd1f3a406baca41f96787b9e42b9e57e/result.edn).
+- `portwatch/chokepoint6`: **completed**. 2 retained search responses; 4 candidate references. [Dossier](../../data/research/research-124baccf2cc11c10729ea7b931af721537fe1aaa20baa2392f1955a95ec1f47e/result.edn).
 
-Retained research: [`portwatch/chokepoint6` failed](../../data/research/research-5cc701950e6edce3d5626fad0746f8b317c693e0c5504676f541bf3df555f187/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-7c7f2c2f913e782d7c8c4796a53005ba1cea59ca72e42858fa5dc59751939f22/result.edn); [`portwatch/chokepoint6` completed](../../data/research/research-31c98d52cdec5a2aa1538d4d5bd5e450a63f1936f14ea557fc70c4a638b007e6/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-566a44f95eb516859835cc20274dda06bb3c8aaf0f578e54a7a1ae0141b7408b/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-810f549809bf4c29de00983cb94c518d176bd6268d3e077b92d672c7f269f82a/result.edn); [`portwatch/chokepoint6` completed](../../data/research/research-d3d0513f4de7573d14ef1edf9d2ad9b9c758a97da464e59c0e24ebd7af47b6de/result.edn).
+Retained research: [`portwatch/chokepoint6` completed](../../data/research/research-124baccf2cc11c10729ea7b931af721537fe1aaa20baa2392f1955a95ec1f47e/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-7d4b270baaa036221bd6accae2e97582dd1f3a406baca41f96787b9e42b9e57e/result.edn); [`portwatch/chokepoint6` failed](../../data/research/research-5cc701950e6edce3d5626fad0746f8b317c693e0c5504676f541bf3df555f187/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-7c7f2c2f913e782d7c8c4796a53005ba1cea59ca72e42858fa5dc59751939f22/result.edn); [`portwatch/chokepoint6` completed](../../data/research/research-31c98d52cdec5a2aa1538d4d5bd5e450a63f1936f14ea557fc70c4a638b007e6/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-566a44f95eb516859835cc20274dda06bb3c8aaf0f578e54a7a1ae0141b7408b/result.edn); [`portwatch/chokepoint4` completed](../../data/research/research-810f549809bf4c29de00983cb94c518d176bd6268d3e077b92d672c7f269f82a/result.edn); [`portwatch/chokepoint6` completed](../../data/research/research-d3d0513f4de7573d14ef1edf9d2ad9b9c758a97da464e59c0e24ebd7af47b6de/result.edn).
 
 Literature metadata supplies leads, not verified experimental findings. Null searches remain valid; failed searches remain failures. Proposed indicators/tests do not modify production definitions. Foresight/Clio event admission is explicitly pending.
 
-Generated: `2027-01-01T19:58:05.900676745Z`
+Generated: `2027-01-02T18:30:56.758604438Z`
 
 Source coverage through: `2026-12-27`
 
